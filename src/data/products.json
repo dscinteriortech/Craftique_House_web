@@ -1,0 +1,3043 @@
+[
+ {
+  "code": "S101",
+  "slug": "bellano-s101",
+  "name": "Bellano Sofa",
+  "category": "sofas",
+  "collection": "Soren",
+  "config": "3 seater + chaise",
+  "seats": 3,
+  "width": 313,
+  "depth": 166,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S101-1.jpg",
+   "/products/S101-2.jpg",
+   "/products/S101-3.jpg",
+   "/products/S101-4.jpg"
+  ],
+  "blurb": "Bellano is a 3 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 0,
+  "bestseller": false
+ },
+ {
+  "code": "S102",
+  "slug": "calder-s102",
+  "name": "Calder Sofa",
+  "category": "sofas",
+  "collection": "Soren",
+  "config": "3 seater + chaise",
+  "seats": 3,
+  "width": 398,
+  "depth": 216,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S102-1.jpg",
+   "/products/S102-2.jpg",
+   "/products/S102-3.jpg",
+   "/products/S102-4.jpg"
+  ],
+  "blurb": "Calder is a 3 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 1,
+  "bestseller": true
+ },
+ {
+  "code": "S103",
+  "slug": "dune-s103",
+  "name": "Dune Sofa",
+  "category": "sofas",
+  "collection": "Soren",
+  "config": "3 seater + chaise",
+  "seats": 3,
+  "width": 397.5,
+  "depth": 161.6,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S103-1.jpg",
+   "/products/S103-2.jpg",
+   "/products/S103-3.jpg",
+   "/products/S103-4.jpg"
+  ],
+  "blurb": "Dune is a 3 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 2,
+  "bestseller": false
+ },
+ {
+  "code": "S104",
+  "slug": "elms-s104",
+  "name": "Elms Sofa",
+  "category": "sofas",
+  "collection": "Soren",
+  "config": "4 seater + Ottoman",
+  "seats": 4,
+  "width": 366,
+  "depth": 180,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S104-1.jpg",
+   "/products/S104-2.jpg",
+   "/products/S104-3.jpg",
+   "/products/S104-4.jpg"
+  ],
+  "blurb": "Elms is a 4 seater + ottoman built on a kiln-dried hardwood frame with a matching loose ottoman — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 3,
+  "bestseller": false
+ },
+ {
+  "code": "S105",
+  "slug": "faro-s105",
+  "name": "Faro Sofa",
+  "category": "sofas",
+  "collection": "Halcyon",
+  "config": "6 seater + chaise",
+  "seats": 6,
+  "width": 380,
+  "depth": 270,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S105-1.jpg",
+   "/products/S105-2.jpg",
+   "/products/S105-3.jpg",
+   "/products/S105-4.jpg"
+  ],
+  "blurb": "Faro is a 6 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — scaled for a large living room and shipped in sections so it clears stairs and lifts.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 4,
+  "bestseller": false
+ },
+ {
+  "code": "S106",
+  "slug": "gable-s106",
+  "name": "Gable Sofa",
+  "category": "sofas",
+  "collection": "Halcyon",
+  "config": "4 seater + chaise",
+  "seats": 4,
+  "width": 305,
+  "depth": 170,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S106-1.jpg",
+   "/products/S106-2.jpg",
+   "/products/S106-3.jpg",
+   "/products/S106-4.jpg"
+  ],
+  "blurb": "Gable is a 4 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 5,
+  "bestseller": false
+ },
+ {
+  "code": "S107",
+  "slug": "hollis-s107",
+  "name": "Hollis Sofa",
+  "category": "sofas",
+  "collection": "Halcyon",
+  "config": "2 seater + 2 chaise",
+  "seats": 2,
+  "width": 203,
+  "depth": 100,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S107-1.jpg",
+   "/products/S107-2.jpg",
+   "/products/S107-3.jpg",
+   "/products/S107-4.jpg"
+  ],
+  "blurb": "Hollis is a 2 seater + 2 chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 6,
+  "bestseller": false
+ },
+ {
+  "code": "S108",
+  "slug": "isola-s108",
+  "name": "Isola Sofa",
+  "category": "sofas",
+  "collection": "Halcyon",
+  "config": "2 seater + 2 chaise",
+  "seats": 2,
+  "width": 366,
+  "depth": 180,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S108-1.jpg",
+   "/products/S108-2.jpg",
+   "/products/S108-3.jpg",
+   "/products/S108-4.jpg"
+  ],
+  "blurb": "Isola is a 2 seater + 2 chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 7,
+  "bestseller": false
+ },
+ {
+  "code": "S109",
+  "slug": "juno-s109",
+  "name": "Juno Sofa",
+  "category": "sofas",
+  "collection": "Halcyon",
+  "config": "3 seater + chaise",
+  "seats": 3,
+  "width": 322,
+  "depth": 170,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S109-1.jpg",
+   "/products/S109-2.jpg",
+   "/products/S109-3.jpg",
+   "/products/S109-4.jpg"
+  ],
+  "blurb": "Juno is a 3 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 8,
+  "bestseller": false
+ },
+ {
+  "code": "S110",
+  "slug": "kessler-s110",
+  "name": "Kessler Sofa",
+  "category": "sofas",
+  "collection": "Halcyon",
+  "config": "3 seater + chaise",
+  "seats": 3,
+  "width": 421,
+  "depth": 280,
+  "height": 61,
+  "dims": null,
+  "images": [
+   "/products/S110-1.jpg",
+   "/products/S110-2.jpg",
+   "/products/S110-3.jpg",
+   "/products/S110-4.jpg"
+  ],
+  "blurb": "Kessler is a 3 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 9,
+  "bestseller": false
+ },
+ {
+  "code": "S111",
+  "slug": "lido-s111",
+  "name": "Lido Sofa",
+  "category": "sofas",
+  "collection": "Halcyon",
+  "config": "4 seater + Ottoman",
+  "seats": 4,
+  "width": 386,
+  "depth": 281,
+  "height": 78,
+  "dims": null,
+  "images": [
+   "/products/S111-1.jpg",
+   "/products/S111-2.jpg",
+   "/products/S111-3.jpg",
+   "/products/S111-4.jpg"
+  ],
+  "blurb": "Lido is a 4 seater + ottoman built on a kiln-dried hardwood frame with a matching loose ottoman — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 10,
+  "bestseller": false
+ },
+ {
+  "code": "S112",
+  "slug": "mirren-s112",
+  "name": "Mirren Sofa",
+  "category": "sofas",
+  "collection": "Brera",
+  "config": "4 seater",
+  "seats": 4,
+  "width": 390,
+  "depth": 300,
+  "height": 60,
+  "dims": null,
+  "images": [
+   "/products/S112-1.jpg",
+   "/products/S112-2.jpg",
+   "/products/S112-3.jpg",
+   "/products/S112-4.jpg"
+  ],
+  "blurb": "Mirren is a 4 seater built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 11,
+  "bestseller": false
+ },
+ {
+  "code": "S113",
+  "slug": "noor-s113",
+  "name": "Noor Sofa",
+  "category": "sofas",
+  "collection": "Brera",
+  "config": "5 seater",
+  "seats": 5,
+  "width": 323,
+  "depth": 275,
+  "height": 66,
+  "dims": null,
+  "images": [
+   "/products/S113-1.jpg",
+   "/products/S113-2.jpg",
+   "/products/S113-3.jpg",
+   "/products/S113-4.jpg"
+  ],
+  "blurb": "Noor is a 5 seater built on a kiln-dried hardwood frame with a clean, low-profile back — scaled for a large living room and shipped in sections so it clears stairs and lifts.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 12,
+  "bestseller": true
+ },
+ {
+  "code": "S114",
+  "slug": "otto-s114",
+  "name": "Otto Sofa",
+  "category": "sofas",
+  "collection": "Brera",
+  "config": "5 seater + chaise",
+  "seats": 5,
+  "width": 320,
+  "depth": 104,
+  "height": 60,
+  "dims": null,
+  "images": [
+   "/products/S114-1.jpg",
+   "/products/S114-2.jpg",
+   "/products/S114-3.jpg",
+   "/products/S114-4.jpg"
+  ],
+  "blurb": "Otto is a 5 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — scaled for a large living room and shipped in sections so it clears stairs and lifts.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 13,
+  "bestseller": false
+ },
+ {
+  "code": "S115",
+  "slug": "palma-s115",
+  "name": "Palma Sofa",
+  "category": "sofas",
+  "collection": "Brera",
+  "config": "3 seater + chaise",
+  "seats": 3,
+  "width": 326,
+  "depth": 2180,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S115-1.jpg",
+   "/products/S115-2.jpg",
+   "/products/S115-3.jpg",
+   "/products/S115-4.jpg"
+  ],
+  "blurb": "Palma is a 3 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 14,
+  "bestseller": false
+ },
+ {
+  "code": "S116",
+  "slug": "quill-s116",
+  "name": "Quill Sofa",
+  "category": "sofas",
+  "collection": "Brera",
+  "config": "3 seater + chaise",
+  "seats": 3,
+  "width": 213,
+  "depth": 330,
+  "height": 71,
+  "dims": null,
+  "images": [
+   "/products/S116-1.jpg",
+   "/products/S116-2.jpg",
+   "/products/S116-3.jpg",
+   "/products/S116-4.jpg"
+  ],
+  "blurb": "Quill is a 3 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 15,
+  "bestseller": false
+ },
+ {
+  "code": "S117",
+  "slug": "ravello-s117",
+  "name": "Ravello Sofa",
+  "category": "sofas",
+  "collection": "Brera",
+  "config": "4 seater",
+  "seats": 4,
+  "width": 289,
+  "depth": 102,
+  "height": 69,
+  "dims": null,
+  "images": [
+   "/products/S117-1.jpg",
+   "/products/S117-2.jpg",
+   "/products/S117-3.jpg",
+   "/products/S117-4.jpg"
+  ],
+  "blurb": "Ravello is a 4 seater built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 16,
+  "bestseller": false
+ },
+ {
+  "code": "S118",
+  "slug": "sabine-s118",
+  "name": "Sabine Sofa",
+  "category": "sofas",
+  "collection": "Brera",
+  "config": "4 seater + chaise",
+  "seats": 4,
+  "width": 391,
+  "depth": 160,
+  "height": 66,
+  "dims": null,
+  "images": [
+   "/products/S118-1.jpg",
+   "/products/S118-2.jpg",
+   "/products/S118-3.jpg",
+   "/products/S118-4.jpg"
+  ],
+  "blurb": "Sabine is a 4 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 17,
+  "bestseller": false
+ },
+ {
+  "code": "S119",
+  "slug": "torres-s119",
+  "name": "Torres Sofa",
+  "category": "sofas",
+  "collection": "Cassia",
+  "config": "3 seater + chaise",
+  "seats": 3,
+  "width": 320,
+  "depth": 160,
+  "height": 66,
+  "dims": null,
+  "images": [
+   "/products/S119-1.jpg",
+   "/products/S119-2.jpg",
+   "/products/S119-3.jpg",
+   "/products/S119-4.jpg"
+  ],
+  "blurb": "Torres is a 3 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 18,
+  "bestseller": false
+ },
+ {
+  "code": "S120",
+  "slug": "umbra-s120",
+  "name": "Umbra Sofa",
+  "category": "sofas",
+  "collection": "Cassia",
+  "config": "2 seater + chaise",
+  "seats": 2,
+  "width": 340,
+  "depth": 170,
+  "height": 71,
+  "dims": null,
+  "images": [
+   "/products/S120-1.jpg",
+   "/products/S120-2.jpg",
+   "/products/S120-3.jpg",
+   "/products/S120-4.jpg"
+  ],
+  "blurb": "Umbra is a 2 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 19,
+  "bestseller": false
+ },
+ {
+  "code": "S121",
+  "slug": "vale-s121",
+  "name": "Vale Sofa",
+  "category": "sofas",
+  "collection": "Cassia",
+  "config": "3 seater + chaise",
+  "seats": 3,
+  "width": 337,
+  "depth": 220,
+  "height": 63,
+  "dims": null,
+  "images": [
+   "/products/S121-1.jpg",
+   "/products/S121-2.jpg",
+   "/products/S121-3.jpg",
+   "/products/S121-4.jpg"
+  ],
+  "blurb": "Vale is a 3 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 20,
+  "bestseller": false
+ },
+ {
+  "code": "S122",
+  "slug": "wren-s122",
+  "name": "Wren Sofa",
+  "category": "sofas",
+  "collection": "Cassia",
+  "config": "4 seater + chaise",
+  "seats": 4,
+  "width": 374,
+  "depth": 170,
+  "height": 71,
+  "dims": null,
+  "images": [
+   "/products/S122-1.jpg",
+   "/products/S122-2.jpg",
+   "/products/S122-3.jpg",
+   "/products/S122-4.jpg"
+  ],
+  "blurb": "Wren is a 4 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 21,
+  "bestseller": false
+ },
+ {
+  "code": "S123",
+  "slug": "xander-s123",
+  "name": "Xander Sofa",
+  "category": "sofas",
+  "collection": "Cassia",
+  "config": "3 seater + Ottoman",
+  "seats": 3,
+  "width": 328,
+  "depth": 211,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S123-1.jpg",
+   "/products/S123-2.jpg",
+   "/products/S123-3.jpg",
+   "/products/S123-4.jpg"
+  ],
+  "blurb": "Xander is a 3 seater + ottoman built on a kiln-dried hardwood frame with a matching loose ottoman — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 22,
+  "bestseller": false
+ },
+ {
+  "code": "S124",
+  "slug": "yarrow-s124",
+  "name": "Yarrow Sofa",
+  "category": "sofas",
+  "collection": "Cassia",
+  "config": "4 seater + chaise",
+  "seats": 4,
+  "width": 325,
+  "depth": 170,
+  "height": 74,
+  "dims": null,
+  "images": [
+   "/products/S124-1.jpg",
+   "/products/S124-2.jpg",
+   "/products/S124-3.jpg",
+   "/products/S124-4.jpg"
+  ],
+  "blurb": "Yarrow is a 4 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 23,
+  "bestseller": true
+ },
+ {
+  "code": "S125",
+  "slug": "zola-s125",
+  "name": "Zola Sofa",
+  "category": "sofas",
+  "collection": "Cassia",
+  "config": "3 seater + Chaise",
+  "seats": 3,
+  "width": 380,
+  "depth": 180,
+  "height": 75,
+  "dims": null,
+  "images": [
+   "/products/S125-1.jpg",
+   "/products/S125-2.jpg",
+   "/products/S125-3.jpg",
+   "/products/S125-4.jpg"
+  ],
+  "blurb": "Zola is a 3 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 24,
+  "bestseller": false
+ },
+ {
+  "code": "S126",
+  "slug": "anders-s126",
+  "name": "Anders Sofa",
+  "category": "sofas",
+  "collection": "Orvieto",
+  "config": "2 seater + 2 chaise",
+  "seats": 2,
+  "width": 390,
+  "depth": 284,
+  "height": 78,
+  "dims": null,
+  "images": [
+   "/products/S126-1.jpg",
+   "/products/S126-2.jpg",
+   "/products/S126-3.jpg",
+   "/products/S126-4.jpg"
+  ],
+  "blurb": "Anders is a 2 seater + 2 chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 25,
+  "bestseller": false
+ },
+ {
+  "code": "S127",
+  "slug": "bruna-s127",
+  "name": "Bruna Sofa",
+  "category": "sofas",
+  "collection": "Orvieto",
+  "config": "4 seater +chaise",
+  "seats": 4,
+  "width": 301,
+  "depth": 285,
+  "height": 71,
+  "dims": null,
+  "images": [
+   "/products/S127-1.jpg",
+   "/products/S127-2.jpg",
+   "/products/S127-3.jpg",
+   "/products/S127-4.jpg"
+  ],
+  "blurb": "Bruna is a 4 seater +chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 26,
+  "bestseller": false
+ },
+ {
+  "code": "S128",
+  "slug": "cortez-s128",
+  "name": "Cortez Sofa",
+  "category": "sofas",
+  "collection": "Orvieto",
+  "config": "5 seater + Ottoman",
+  "seats": 5,
+  "width": 440,
+  "depth": 260,
+  "height": 65,
+  "dims": null,
+  "images": [
+   "/products/S128-1.jpg",
+   "/products/S128-2.jpg",
+   "/products/S128-3.jpg",
+   "/products/S128-4.jpg"
+  ],
+  "blurb": "Cortez is a 5 seater + ottoman built on a kiln-dried hardwood frame with a matching loose ottoman — scaled for a large living room and shipped in sections so it clears stairs and lifts.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 27,
+  "bestseller": false
+ },
+ {
+  "code": "S129",
+  "slug": "delvaux-s129",
+  "name": "Delvaux Sofa",
+  "category": "sofas",
+  "collection": "Orvieto",
+  "config": "3 seater +chaise",
+  "seats": 3,
+  "width": 390,
+  "depth": 216,
+  "height": 60,
+  "dims": null,
+  "images": [
+   "/products/S129-1.jpg",
+   "/products/S129-2.jpg",
+   "/products/S129-3.jpg",
+   "/products/S129-4.jpg"
+  ],
+  "blurb": "Delvaux is a 3 seater +chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 28,
+  "bestseller": false
+ },
+ {
+  "code": "S130",
+  "slug": "ember-s130",
+  "name": "Ember Sofa",
+  "category": "sofas",
+  "collection": "Orvieto",
+  "config": "3 seater + Chaise",
+  "seats": 3,
+  "width": 410,
+  "depth": 230,
+  "height": 66,
+  "dims": null,
+  "images": [
+   "/products/S130-1.jpg",
+   "/products/S130-2.jpg",
+   "/products/S130-3.jpg",
+   "/products/S130-4.jpg"
+  ],
+  "blurb": "Ember is a 3 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 29,
+  "bestseller": false
+ },
+ {
+  "code": "S131",
+  "slug": "fenwick-s131",
+  "name": "Fenwick Sofa",
+  "category": "sofas",
+  "collection": "Orvieto",
+  "config": "3 seater +chaise",
+  "seats": 3,
+  "width": 330,
+  "depth": 200,
+  "height": 75,
+  "dims": null,
+  "images": [
+   "/products/S131-1.jpg",
+   "/products/S131-2.jpg",
+   "/products/S131-3.jpg",
+   "/products/S131-4.jpg"
+  ],
+  "blurb": "Fenwick is a 3 seater +chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 30,
+  "bestseller": false
+ },
+ {
+  "code": "S132",
+  "slug": "grove-s132",
+  "name": "Grove Sofa",
+  "category": "sofas",
+  "collection": "Orvieto",
+  "config": "2 seater",
+  "seats": 2,
+  "width": 292,
+  "depth": 95,
+  "height": 88,
+  "dims": null,
+  "images": [
+   "/products/S132-1.jpg",
+   "/products/S132-2.jpg",
+   "/products/S132-3.jpg",
+   "/products/S132-4.jpg"
+  ],
+  "blurb": "Grove is a 2 seater built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 31,
+  "bestseller": false
+ },
+ {
+  "code": "S133",
+  "slug": "harlow-s133",
+  "name": "Harlow Sofa",
+  "category": "sofas",
+  "collection": "Nord",
+  "config": "4 seater +Ottoman",
+  "seats": 4,
+  "width": 321,
+  "depth": 255,
+  "height": 73,
+  "dims": null,
+  "images": [
+   "/products/S133-1.jpg",
+   "/products/S133-2.jpg",
+   "/products/S133-3.jpg",
+   "/products/S133-4.jpg"
+  ],
+  "blurb": "Harlow is a 4 seater +ottoman built on a kiln-dried hardwood frame with a matching loose ottoman — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 32,
+  "bestseller": false
+ },
+ {
+  "code": "S134",
+  "slug": "ines-s134",
+  "name": "Ines Sofa",
+  "category": "sofas",
+  "collection": "Nord",
+  "config": "3 seater",
+  "seats": 3,
+  "width": 220,
+  "depth": 100,
+  "height": 100,
+  "dims": null,
+  "images": [
+   "/products/S134-1.jpg",
+   "/products/S134-2.jpg",
+   "/products/S134-3.jpg",
+   "/products/S134-4.jpg"
+  ],
+  "blurb": "Ines is a 3 seater built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 33,
+  "bestseller": false
+ },
+ {
+  "code": "S135",
+  "slug": "jarvis-s135",
+  "name": "Jarvis Sofa",
+  "category": "sofas",
+  "collection": "Nord",
+  "config": "3 seater +chaise",
+  "seats": 3,
+  "width": 368,
+  "depth": 222,
+  "height": 52,
+  "dims": null,
+  "images": [
+   "/products/S135-1.jpg",
+   "/products/S135-2.jpg",
+   "/products/S135-3.jpg",
+   "/products/S135-4.jpg"
+  ],
+  "blurb": "Jarvis is a 3 seater +chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 34,
+  "bestseller": true
+ },
+ {
+  "code": "S136",
+  "slug": "koss-s136",
+  "name": "Koss Sofa",
+  "category": "sofas",
+  "collection": "Nord",
+  "config": "6 seater + Ottoman",
+  "seats": 6,
+  "width": 421,
+  "depth": 341,
+  "height": 62,
+  "dims": null,
+  "images": [
+   "/products/S136-1.jpg",
+   "/products/S136-2.jpg",
+   "/products/S136-3.jpg",
+   "/products/S136-4.jpg"
+  ],
+  "blurb": "Koss is a 6 seater + ottoman built on a kiln-dried hardwood frame with a matching loose ottoman — scaled for a large living room and shipped in sections so it clears stairs and lifts.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 35,
+  "bestseller": false
+ },
+ {
+  "code": "S137",
+  "slug": "lennox-s137",
+  "name": "Lennox Sofa",
+  "category": "sofas",
+  "collection": "Nord",
+  "config": "3 seater +chaise",
+  "seats": 3,
+  "width": 339,
+  "depth": 430,
+  "height": 66,
+  "dims": null,
+  "images": [
+   "/products/S137-1.jpg",
+   "/products/S137-2.jpg",
+   "/products/S137-3.jpg",
+   "/products/S137-4.jpg"
+  ],
+  "blurb": "Lennox is a 3 seater +chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 36,
+  "bestseller": false
+ },
+ {
+  "code": "S138",
+  "slug": "merano-s138",
+  "name": "Merano Sofa",
+  "category": "sofas",
+  "collection": "Nord",
+  "config": "4seater + chaise",
+  "seats": 4,
+  "width": 106,
+  "depth": 160,
+  "height": 68,
+  "dims": null,
+  "images": [
+   "/products/S138-1.jpg",
+   "/products/S138-2.jpg",
+   "/products/S138-3.jpg",
+   "/products/S138-4.jpg"
+  ],
+  "blurb": "Merano is a 4seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 37,
+  "bestseller": false
+ },
+ {
+  "code": "S139",
+  "slug": "novara-s139",
+  "name": "Novara Sofa",
+  "category": "sofas",
+  "collection": "Nord",
+  "config": "5 seater",
+  "seats": 5,
+  "width": 162,
+  "depth": 91,
+  "height": 86,
+  "dims": null,
+  "images": [
+   "/products/S139-1.jpg",
+   "/products/S139-2.jpg",
+   "/products/S139-3.jpg",
+   "/products/S139-4.jpg"
+  ],
+  "blurb": "Novara is a 5 seater built on a kiln-dried hardwood frame with a clean, low-profile back — scaled for a large living room and shipped in sections so it clears stairs and lifts.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 38,
+  "bestseller": false
+ },
+ {
+  "code": "S140",
+  "slug": "ostend-s140",
+  "name": "Ostend Sofa",
+  "category": "sofas",
+  "collection": "Lumen",
+  "config": "5 seater",
+  "seats": 5,
+  "width": 388,
+  "depth": 266,
+  "height": 64,
+  "dims": null,
+  "images": [
+   "/products/S140-1.jpg",
+   "/products/S140-2.jpg",
+   "/products/S140-3.jpg",
+   "/products/S140-4.jpg"
+  ],
+  "blurb": "Ostend is a 5 seater built on a kiln-dried hardwood frame with a clean, low-profile back — scaled for a large living room and shipped in sections so it clears stairs and lifts.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 39,
+  "bestseller": false
+ },
+ {
+  "code": "S141",
+  "slug": "pomona-s141",
+  "name": "Pomona Sofa",
+  "category": "sofas",
+  "collection": "Lumen",
+  "config": "4 seater + Chaise",
+  "seats": 4,
+  "width": 324,
+  "depth": 97,
+  "height": 75,
+  "dims": null,
+  "images": [
+   "/products/S141-1.jpg",
+   "/products/S141-2.jpg",
+   "/products/S141-3.jpg",
+   "/products/S141-4.jpg"
+  ],
+  "blurb": "Pomona is a 4 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 40,
+  "bestseller": false
+ },
+ {
+  "code": "S142",
+  "slug": "quarry-s142",
+  "name": "Quarry Sofa",
+  "category": "sofas",
+  "collection": "Lumen",
+  "config": "2 seater + 2 Ottomam",
+  "seats": 2,
+  "width": 388,
+  "depth": 266,
+  "height": 61,
+  "dims": null,
+  "images": [
+   "/products/S142-1.jpg",
+   "/products/S142-2.jpg",
+   "/products/S142-3.jpg",
+   "/products/S142-4.jpg"
+  ],
+  "blurb": "Quarry is a 2 seater + 2 ottomam built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 41,
+  "bestseller": false
+ },
+ {
+  "code": "S143",
+  "slug": "rialto-s143",
+  "name": "Rialto Sofa",
+  "category": "sofas",
+  "collection": "Lumen",
+  "config": "4 seater + Chaise",
+  "seats": 4,
+  "width": 380,
+  "depth": 250,
+  "height": 64,
+  "dims": null,
+  "images": [
+   "/products/S143-1.jpg",
+   "/products/S143-2.jpg",
+   "/products/S143-3.jpg",
+   "/products/S143-4.jpg"
+  ],
+  "blurb": "Rialto is a 4 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 42,
+  "bestseller": false
+ },
+ {
+  "code": "S144",
+  "slug": "selby-s144",
+  "name": "Selby Sofa",
+  "category": "sofas",
+  "collection": "Lumen",
+  "config": "6 seater + Chaise",
+  "seats": 6,
+  "width": 200,
+  "depth": 304,
+  "height": 72,
+  "dims": null,
+  "images": [
+   "/products/S144-1.jpg",
+   "/products/S144-2.jpg",
+   "/products/S144-3.jpg",
+   "/products/S144-4.jpg"
+  ],
+  "blurb": "Selby is a 6 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — scaled for a large living room and shipped in sections so it clears stairs and lifts.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 43,
+  "bestseller": false
+ },
+ {
+  "code": "S145",
+  "slug": "thorne-s145",
+  "name": "Thorne Sofa",
+  "category": "sofas",
+  "collection": "Lumen",
+  "config": "6 seater + Chaise",
+  "seats": 6,
+  "width": 370,
+  "depth": 243,
+  "height": 77,
+  "dims": null,
+  "images": [
+   "/products/S145-1.jpg",
+   "/products/S145-2.jpg",
+   "/products/S145-3.jpg",
+   "/products/S145-4.jpg"
+  ],
+  "blurb": "Thorne is a 6 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — scaled for a large living room and shipped in sections so it clears stairs and lifts.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 44,
+  "bestseller": false
+ },
+ {
+  "code": "S146",
+  "slug": "ulric-s146",
+  "name": "Ulric Sofa",
+  "category": "sofas",
+  "collection": "Lumen",
+  "config": "6 seater + Chaise",
+  "seats": 6,
+  "width": 333,
+  "depth": 170,
+  "height": 58,
+  "dims": null,
+  "images": [
+   "/products/S146-1.jpg",
+   "/products/S146-2.jpg",
+   "/products/S146-3.jpg",
+   "/products/S146-4.jpg"
+  ],
+  "blurb": "Ulric is a 6 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — scaled for a large living room and shipped in sections so it clears stairs and lifts.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 45,
+  "bestseller": true
+ },
+ {
+  "code": "S147",
+  "slug": "verdi-s147",
+  "name": "Verdi Sofa",
+  "category": "sofas",
+  "collection": "Verona",
+  "config": "7 seater + Chaise",
+  "seats": 7,
+  "width": 343,
+  "depth": 170,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S147-1.jpg",
+   "/products/S147-2.jpg",
+   "/products/S147-3.jpg",
+   "/products/S147-4.jpg"
+  ],
+  "blurb": "Verdi is a 7 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — scaled for a large living room and shipped in sections so it clears stairs and lifts.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 46,
+  "bestseller": false
+ },
+ {
+  "code": "S148",
+  "slug": "winslow-s148",
+  "name": "Winslow Sofa",
+  "category": "sofas",
+  "collection": "Verona",
+  "config": "6 seater + Chaise",
+  "seats": 6,
+  "width": 418,
+  "depth": 266,
+  "height": 72,
+  "dims": null,
+  "images": [
+   "/products/S148-1.jpg",
+   "/products/S148-2.jpg",
+   "/products/S148-3.jpg",
+   "/products/S148-4.jpg"
+  ],
+  "blurb": "Winslow is a 6 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — scaled for a large living room and shipped in sections so it clears stairs and lifts.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 47,
+  "bestseller": false
+ },
+ {
+  "code": "S149",
+  "slug": "yates-s149",
+  "name": "Yates Sofa",
+  "category": "sofas",
+  "collection": "Verona",
+  "config": "4 seater + Chaise",
+  "seats": 4,
+  "width": 330,
+  "depth": 265,
+  "height": 81,
+  "dims": null,
+  "images": [
+   "/products/S149-1.jpg",
+   "/products/S149-2.jpg",
+   "/products/S149-3.jpg",
+   "/products/S149-4.jpg"
+  ],
+  "blurb": "Yates is a 4 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 48,
+  "bestseller": false
+ },
+ {
+  "code": "S150",
+  "slug": "aria-s150",
+  "name": "Aria Sofa",
+  "category": "sofas",
+  "collection": "Verona",
+  "config": "6 seater + Chaise",
+  "seats": 6,
+  "width": 318,
+  "depth": 180,
+  "height": 60,
+  "dims": null,
+  "images": [
+   "/products/S150-1.jpg",
+   "/products/S150-2.jpg",
+   "/products/S150-3.jpg",
+   "/products/S150-4.jpg"
+  ],
+  "blurb": "Aria is a 6 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — scaled for a large living room and shipped in sections so it clears stairs and lifts.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 49,
+  "bestseller": false
+ },
+ {
+  "code": "S151",
+  "slug": "bellano-s151",
+  "name": "Bellano Sofa",
+  "category": "sofas",
+  "collection": "Verona",
+  "config": "4 seater + Chaise",
+  "seats": 4,
+  "width": 398,
+  "depth": 180,
+  "height": 61,
+  "dims": null,
+  "images": [
+   "/products/S151-1.jpg",
+   "/products/S151-2.jpg",
+   "/products/S151-3.jpg",
+   "/products/S151-4.jpg"
+  ],
+  "blurb": "Bellano is a 4 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 50,
+  "bestseller": false
+ },
+ {
+  "code": "S152",
+  "slug": "calder-s152",
+  "name": "Calder Sofa",
+  "category": "sofas",
+  "collection": "Verona",
+  "config": "4 seater + Ottoman",
+  "seats": 4,
+  "width": 398,
+  "depth": 180,
+  "height": 83,
+  "dims": null,
+  "images": [
+   "/products/S152-1.jpg",
+   "/products/S152-2.jpg",
+   "/products/S152-3.jpg",
+   "/products/S152-4.jpg"
+  ],
+  "blurb": "Calder is a 4 seater + ottoman built on a kiln-dried hardwood frame with a matching loose ottoman — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 51,
+  "bestseller": false
+ },
+ {
+  "code": "S153",
+  "slug": "dune-s153",
+  "name": "Dune Sofa",
+  "category": "sofas",
+  "collection": "Verona",
+  "config": "3 seater + Chaise",
+  "seats": 3,
+  "width": 337,
+  "depth": 220,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S153-1.jpg",
+   "/products/S153-2.jpg",
+   "/products/S153-3.jpg",
+   "/products/S153-4.jpg"
+  ],
+  "blurb": "Dune is a 3 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 52,
+  "bestseller": false
+ },
+ {
+  "code": "S154",
+  "slug": "elms-s154",
+  "name": "Elms Sofa",
+  "category": "sofas",
+  "collection": "Atrium",
+  "config": "3 seater + Chaise",
+  "seats": 3,
+  "width": 326,
+  "depth": 168,
+  "height": 78,
+  "dims": null,
+  "images": [
+   "/products/S154-1.jpg",
+   "/products/S154-2.jpg",
+   "/products/S154-3.jpg",
+   "/products/S154-4.jpg"
+  ],
+  "blurb": "Elms is a 3 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 53,
+  "bestseller": false
+ },
+ {
+  "code": "S155",
+  "slug": "faro-s155",
+  "name": "Faro Sofa",
+  "category": "sofas",
+  "collection": "Atrium",
+  "config": "3 seater + Chaise",
+  "seats": 3,
+  "width": 280,
+  "depth": 200,
+  "height": 65,
+  "dims": null,
+  "images": [
+   "/products/S155-1.jpg",
+   "/products/S155-2.jpg",
+   "/products/S155-3.jpg",
+   "/products/S155-4.jpg"
+  ],
+  "blurb": "Faro is a 3 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 54,
+  "bestseller": false
+ },
+ {
+  "code": "S156",
+  "slug": "gable-s156",
+  "name": "Gable Sofa",
+  "category": "sofas",
+  "collection": "Atrium",
+  "config": "3 seater",
+  "seats": 3,
+  "width": 280,
+  "depth": 200,
+  "height": 65,
+  "dims": null,
+  "images": [
+   "/products/S156-1.jpg",
+   "/products/S156-2.jpg",
+   "/products/S156-3.jpg",
+   "/products/S156-4.jpg"
+  ],
+  "blurb": "Gable is a 3 seater built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 55,
+  "bestseller": false
+ },
+ {
+  "code": "S157",
+  "slug": "hollis-s157",
+  "name": "Hollis Sofa",
+  "category": "sofas",
+  "collection": "Atrium",
+  "config": "3 seater",
+  "seats": 3,
+  "width": 220,
+  "depth": 98,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S157-1.jpg",
+   "/products/S157-2.jpg",
+   "/products/S157-3.jpg",
+   "/products/S157-4.jpg"
+  ],
+  "blurb": "Hollis is a 3 seater built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 56,
+  "bestseller": true
+ },
+ {
+  "code": "S158",
+  "slug": "isola-s158",
+  "name": "Isola Sofa",
+  "category": "sofas",
+  "collection": "Atrium",
+  "config": "3 seater",
+  "seats": 3,
+  "width": 260,
+  "depth": 110,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S158-1.jpg",
+   "/products/S158-2.jpg",
+   "/products/S158-3.jpg",
+   "/products/S158-4.jpg"
+  ],
+  "blurb": "Isola is a 3 seater built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 57,
+  "bestseller": false
+ },
+ {
+  "code": "S159",
+  "slug": "juno-s159",
+  "name": "Juno Sofa",
+  "category": "sofas",
+  "collection": "Atrium",
+  "config": "3 seater",
+  "seats": 3,
+  "width": 245,
+  "depth": 96,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S159-1.jpg",
+   "/products/S159-2.jpg",
+   "/products/S159-3.jpg",
+   "/products/S159-4.jpg"
+  ],
+  "blurb": "Juno is a 3 seater built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 58,
+  "bestseller": false
+ },
+ {
+  "code": "S160",
+  "slug": "kessler-s160",
+  "name": "Kessler Sofa",
+  "category": "sofas",
+  "collection": "Atrium",
+  "config": "3 seater",
+  "seats": 3,
+  "width": 223,
+  "depth": 105,
+  "height": 66,
+  "dims": null,
+  "images": [
+   "/products/S160-1.jpg",
+   "/products/S160-2.jpg",
+   "/products/S160-3.jpg",
+   "/products/S160-4.jpg"
+  ],
+  "blurb": "Kessler is a 3 seater built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 59,
+  "bestseller": false
+ },
+ {
+  "code": "S161",
+  "slug": "lido-s161",
+  "name": "Lido Sofa",
+  "category": "sofas",
+  "collection": "Marchetti",
+  "config": "3 seater",
+  "seats": 3,
+  "width": 220,
+  "depth": 100,
+  "height": 67,
+  "dims": null,
+  "images": [
+   "/products/S161-1.jpg",
+   "/products/S161-2.jpg",
+   "/products/S161-3.jpg",
+   "/products/S161-4.jpg"
+  ],
+  "blurb": "Lido is a 3 seater built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 60,
+  "bestseller": false
+ },
+ {
+  "code": "S162",
+  "slug": "mirren-s162",
+  "name": "Mirren Sofa",
+  "category": "sofas",
+  "collection": "Marchetti",
+  "config": "3 seater",
+  "seats": 3,
+  "width": 190,
+  "depth": 95,
+  "height": 67,
+  "dims": null,
+  "images": [
+   "/products/S162-1.jpg",
+   "/products/S162-2.jpg",
+   "/products/S162-3.jpg",
+   "/products/S162-4.jpg"
+  ],
+  "blurb": "Mirren is a 3 seater built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 61,
+  "bestseller": false
+ },
+ {
+  "code": "S163",
+  "slug": "noor-s163",
+  "name": "Noor Sofa",
+  "category": "sofas",
+  "collection": "Marchetti",
+  "config": "3 seater + Chaise",
+  "seats": 3,
+  "width": 313,
+  "depth": 180,
+  "height": 74,
+  "dims": null,
+  "images": [
+   "/products/S163-1.jpg",
+   "/products/S163-2.jpg",
+   "/products/S163-3.jpg",
+   "/products/S163-4.jpg"
+  ],
+  "blurb": "Noor is a 3 seater + chaise built on a kiln-dried hardwood frame with an open chaise that can be specified on either side — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Chaise can be specified left or right",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 62,
+  "bestseller": false
+ },
+ {
+  "code": "S164",
+  "slug": "otto-s164",
+  "name": "Otto Sofa",
+  "category": "sofas",
+  "collection": "Marchetti",
+  "config": "4 seater",
+  "seats": 4,
+  "width": 370,
+  "depth": 161,
+  "height": 70,
+  "dims": null,
+  "images": [
+   "/products/S164-1.jpg",
+   "/products/S164-2.jpg",
+   "/products/S164-3.jpg",
+   "/products/S164-4.jpg"
+  ],
+  "blurb": "Otto is a 4 seater built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 63,
+  "bestseller": false
+ },
+ {
+  "code": "S165",
+  "slug": "palma-s165",
+  "name": "Palma Sofa",
+  "category": "sofas",
+  "collection": "Marchetti",
+  "config": "4 seater",
+  "seats": 4,
+  "width": 360,
+  "depth": 150,
+  "height": 66,
+  "dims": null,
+  "images": [
+   "/products/S165-1.jpg",
+   "/products/S165-2.jpg",
+   "/products/S165-3.jpg",
+   "/products/S165-4.jpg"
+  ],
+  "blurb": "Palma is a 4 seater built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 64,
+  "bestseller": false
+ },
+ {
+  "code": "S167",
+  "slug": "ravello-s167",
+  "name": "Ravello Sofa",
+  "category": "sofas",
+  "collection": "Marchetti",
+  "config": "2 seater",
+  "seats": 2,
+  "width": 240,
+  "depth": 100,
+  "height": 65,
+  "dims": null,
+  "images": [
+   "/products/S167-1.jpg",
+   "/products/S167-2.jpg",
+   "/products/S167-3.jpg",
+   "/products/S167-4.jpg"
+  ],
+  "blurb": "Ravello is a 2 seater built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 65,
+  "bestseller": false
+ },
+ {
+  "code": "S168",
+  "slug": "sabine-s168",
+  "name": "Sabine Sofa",
+  "category": "sofas",
+  "collection": "Soren",
+  "config": "3 seater",
+  "seats": 3,
+  "width": 220,
+  "depth": 95,
+  "height": 71,
+  "dims": null,
+  "images": [
+   "/products/S168-1.jpg",
+   "/products/S168-2.jpg",
+   "/products/S168-3.jpg",
+   "/products/S168-4.jpg"
+  ],
+  "blurb": "Sabine is a 3 seater built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 66,
+  "bestseller": true
+ },
+ {
+  "code": "S169",
+  "slug": "torres-s169",
+  "name": "Torres Sofa",
+  "category": "sofas",
+  "collection": "Soren",
+  "config": "2 seater",
+  "seats": 2,
+  "width": 329,
+  "depth": 104,
+  "height": 66,
+  "dims": null,
+  "images": [
+   "/products/S169-1.jpg",
+   "/products/S169-2.jpg",
+   "/products/S169-3.jpg",
+   "/products/S169-4.jpg"
+  ],
+  "blurb": "Torres is a 2 seater built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 67,
+  "bestseller": false
+ },
+ {
+  "code": "S170",
+  "slug": "umbra-s170",
+  "name": "Umbra Sofa",
+  "category": "sofas",
+  "collection": "Soren",
+  "config": "4 seater + Chaies",
+  "seats": 4,
+  "width": 282,
+  "depth": 100,
+  "height": 73,
+  "dims": null,
+  "images": [
+   "/products/S170-1.jpg",
+   "/products/S170-2.jpg",
+   "/products/S170-3.jpg",
+   "/products/S170-4.jpg"
+  ],
+  "blurb": "Umbra is a 4 seater + chaies built on a kiln-dried hardwood frame with a clean, low-profile back — proportioned for apartment living without giving up seat depth.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Modular — rearranges as your room changes",
+   "Removable, dry-cleanable covers",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 68,
+  "bestseller": false
+ },
+ {
+  "code": "S171",
+  "slug": "vale-s171",
+  "name": "Vale Accent Chair",
+  "category": "chairs",
+  "collection": "Soren",
+  "config": "Accent Chair",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "750x750x680mm",
+  "images": [
+   "/products/S171-1.jpg"
+  ],
+  "blurb": "Vale is an accent chair built to sit alongside our larger seating. A compact footprint, a properly supportive back, and the same upholstery library as the sofas.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Webbed suspension seat platform",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 69,
+  "bestseller": false
+ },
+ {
+  "code": "S172",
+  "slug": "wren-s172",
+  "name": "Wren Accent Chair",
+  "category": "chairs",
+  "collection": "Soren",
+  "config": "Accent Chair",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "670x840x790mm",
+  "images": [
+   "/products/S172-1.jpg"
+  ],
+  "blurb": "Wren is an accent chair built to sit alongside our larger seating. A compact footprint, a properly supportive back, and the same upholstery library as the sofas.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Webbed suspension seat platform",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 70,
+  "bestseller": false
+ },
+ {
+  "code": "S173",
+  "slug": "xander-s173",
+  "name": "Xander Accent Chair",
+  "category": "chairs",
+  "collection": "Soren",
+  "config": "Accent Chair",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "840x770x750mm",
+  "images": [
+   "/products/S173-1.jpg"
+  ],
+  "blurb": "Xander is an accent chair built to sit alongside our larger seating. A compact footprint, a properly supportive back, and the same upholstery library as the sofas.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Webbed suspension seat platform",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 71,
+  "bestseller": false
+ },
+ {
+  "code": "S174",
+  "slug": "yarrow-s174",
+  "name": "Yarrow Accent Chair",
+  "category": "chairs",
+  "collection": "Soren",
+  "config": "Accent Chair",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "840x770x750mm",
+  "images": [
+   "/products/S174-1.jpg"
+  ],
+  "blurb": "Yarrow is an accent chair built to sit alongside our larger seating. A compact footprint, a properly supportive back, and the same upholstery library as the sofas.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Webbed suspension seat platform",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 72,
+  "bestseller": false
+ },
+ {
+  "code": "S175",
+  "slug": "zola-s175",
+  "name": "Zola Accent Chair",
+  "category": "chairs",
+  "collection": "Halcyon",
+  "config": "Accent Chair",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "700X850X800mm",
+  "images": [
+   "/products/S175-1.jpg"
+  ],
+  "blurb": "Zola is an accent chair built to sit alongside our larger seating. A compact footprint, a properly supportive back, and the same upholstery library as the sofas.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Webbed suspension seat platform",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 73,
+  "bestseller": false
+ },
+ {
+  "code": "S176",
+  "slug": "anders-s176",
+  "name": "Anders Accent Chair",
+  "category": "chairs",
+  "collection": "Halcyon",
+  "config": "Accent Chair",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "900X820X670mm",
+  "images": [
+   "/products/S176-1.jpg"
+  ],
+  "blurb": "Anders is an accent chair built to sit alongside our larger seating. A compact footprint, a properly supportive back, and the same upholstery library as the sofas.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Webbed suspension seat platform",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 74,
+  "bestseller": false
+ },
+ {
+  "code": "S177",
+  "slug": "bruna-s177",
+  "name": "Bruna Accent Chair",
+  "category": "chairs",
+  "collection": "Halcyon",
+  "config": "Accent Chair",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "840X770X940mm",
+  "images": [
+   "/products/S177-1.jpg"
+  ],
+  "blurb": "Bruna is an accent chair built to sit alongside our larger seating. A compact footprint, a properly supportive back, and the same upholstery library as the sofas.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Webbed suspension seat platform",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 75,
+  "bestseller": false
+ },
+ {
+  "code": "S178",
+  "slug": "cortez-s178",
+  "name": "Cortez Accent Chair",
+  "category": "chairs",
+  "collection": "Halcyon",
+  "config": "Accent Chair",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "750x750x770mm",
+  "images": [
+   "/products/S178-1.jpg"
+  ],
+  "blurb": "Cortez is an accent chair built to sit alongside our larger seating. A compact footprint, a properly supportive back, and the same upholstery library as the sofas.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Webbed suspension seat platform",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 76,
+  "bestseller": false
+ },
+ {
+  "code": "S179",
+  "slug": "delvaux-s179",
+  "name": "Delvaux Accent Chair",
+  "category": "chairs",
+  "collection": "Halcyon",
+  "config": "Accent Chair",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "690X640X660mm",
+  "images": [
+   "/products/S179-1.jpg"
+  ],
+  "blurb": "Delvaux is an accent chair built to sit alongside our larger seating. A compact footprint, a properly supportive back, and the same upholstery library as the sofas.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Webbed suspension seat platform",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 77,
+  "bestseller": true
+ },
+ {
+  "code": "S180",
+  "slug": "ember-s180",
+  "name": "Ember Accent Chair",
+  "category": "chairs",
+  "collection": "Halcyon",
+  "config": "Accent Chair",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "750X750X770mm",
+  "images": [
+   "/products/S180-1.jpg"
+  ],
+  "blurb": "Ember is an accent chair built to sit alongside our larger seating. A compact footprint, a properly supportive back, and the same upholstery library as the sofas.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Webbed suspension seat platform",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 78,
+  "bestseller": false
+ },
+ {
+  "code": "S181",
+  "slug": "fenwick-s181",
+  "name": "Fenwick Accent Chair",
+  "category": "chairs",
+  "collection": "Halcyon",
+  "config": "Accent Chair",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "1350x500x400mm",
+  "images": [
+   "/products/S181-1.jpg"
+  ],
+  "blurb": "Fenwick is an accent chair built to sit alongside our larger seating. A compact footprint, a properly supportive back, and the same upholstery library as the sofas.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Webbed suspension seat platform",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 79,
+  "bestseller": false
+ },
+ {
+  "code": "S182",
+  "slug": "grove-s182",
+  "name": "Grove Bed",
+  "category": "beds",
+  "collection": "Brera",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2330x1960x1050mm",
+  "images": [
+   "/products/S182-1.jpg"
+  ],
+  "blurb": "Grove is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 80,
+  "bestseller": false
+ },
+ {
+  "code": "S183",
+  "slug": "harlow-s183",
+  "name": "Harlow Bed",
+  "category": "beds",
+  "collection": "Brera",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2200x1910x1000mm",
+  "images": [
+   "/products/S183-1.jpg"
+  ],
+  "blurb": "Harlow is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 81,
+  "bestseller": false
+ },
+ {
+  "code": "S184",
+  "slug": "ines-s184",
+  "name": "Ines Bed",
+  "category": "beds",
+  "collection": "Brera",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2330x1960x1050mm",
+  "images": [
+   "/products/S184-1.jpg"
+  ],
+  "blurb": "Ines is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 82,
+  "bestseller": false
+ },
+ {
+  "code": "S185",
+  "slug": "jarvis-s185",
+  "name": "Jarvis Bed",
+  "category": "beds",
+  "collection": "Brera",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2200x1910x1000mm",
+  "images": [
+   "/products/S185-1.jpg"
+  ],
+  "blurb": "Jarvis is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 83,
+  "bestseller": false
+ },
+ {
+  "code": "S186",
+  "slug": "koss-s186",
+  "name": "Koss Bed",
+  "category": "beds",
+  "collection": "Brera",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2330x1960x1050mm",
+  "images": [
+   "/products/S186-1.jpg"
+  ],
+  "blurb": "Koss is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 84,
+  "bestseller": false
+ },
+ {
+  "code": "S187",
+  "slug": "lennox-s187",
+  "name": "Lennox Bed",
+  "category": "beds",
+  "collection": "Brera",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2200x1910x1000mm",
+  "images": [
+   "/products/S187-1.jpg"
+  ],
+  "blurb": "Lennox is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 85,
+  "bestseller": false
+ },
+ {
+  "code": "S188",
+  "slug": "merano-s188",
+  "name": "Merano Bed",
+  "category": "beds",
+  "collection": "Brera",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2330x1960x1050mm",
+  "images": [
+   "/products/S188-1.jpg"
+  ],
+  "blurb": "Merano is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 86,
+  "bestseller": false
+ },
+ {
+  "code": "S189",
+  "slug": "novara-s189",
+  "name": "Novara Bed",
+  "category": "beds",
+  "collection": "Cassia",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2200x1910x1000mm",
+  "images": [
+   "/products/S189-1.jpg"
+  ],
+  "blurb": "Novara is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 87,
+  "bestseller": false
+ },
+ {
+  "code": "S190",
+  "slug": "ostend-s190",
+  "name": "Ostend Bed",
+  "category": "beds",
+  "collection": "Cassia",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2330x1960x1050mm",
+  "images": [
+   "/products/S190-1.jpg"
+  ],
+  "blurb": "Ostend is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 88,
+  "bestseller": true
+ },
+ {
+  "code": "S191",
+  "slug": "pomona-s191",
+  "name": "Pomona Bed",
+  "category": "beds",
+  "collection": "Cassia",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2200x1910x1000mm",
+  "images": [
+   "/products/S191-1.jpg"
+  ],
+  "blurb": "Pomona is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 89,
+  "bestseller": false
+ },
+ {
+  "code": "S192",
+  "slug": "quarry-s192",
+  "name": "Quarry Bed",
+  "category": "beds",
+  "collection": "Cassia",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2330x1960x1050mm",
+  "images": [
+   "/products/S192-1.jpg"
+  ],
+  "blurb": "Quarry is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 90,
+  "bestseller": false
+ },
+ {
+  "code": "S193",
+  "slug": "rialto-s193",
+  "name": "Rialto Bed",
+  "category": "beds",
+  "collection": "Cassia",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2200x1910x1000mm",
+  "images": [
+   "/products/S193-1.jpg"
+  ],
+  "blurb": "Rialto is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 91,
+  "bestseller": false
+ },
+ {
+  "code": "S194",
+  "slug": "selby-s194",
+  "name": "Selby Bed",
+  "category": "beds",
+  "collection": "Cassia",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2330x1960x1050mm",
+  "images": [
+   "/products/S194-1.jpg"
+  ],
+  "blurb": "Selby is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 92,
+  "bestseller": false
+ },
+ {
+  "code": "S195",
+  "slug": "thorne-s195",
+  "name": "Thorne Bed",
+  "category": "beds",
+  "collection": "Cassia",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2200x1910x1000mm",
+  "images": [
+   "/products/S195-1.jpg"
+  ],
+  "blurb": "Thorne is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 93,
+  "bestseller": false
+ },
+ {
+  "code": "S196",
+  "slug": "ulric-s196",
+  "name": "Ulric Bed",
+  "category": "beds",
+  "collection": "Orvieto",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2330x1960x1050mm",
+  "images": [
+   "/products/S196-1.jpg"
+  ],
+  "blurb": "Ulric is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 94,
+  "bestseller": false
+ },
+ {
+  "code": "S197",
+  "slug": "verdi-s197",
+  "name": "Verdi Bed",
+  "category": "beds",
+  "collection": "Orvieto",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2200x1910x1000mm",
+  "images": [
+   "/products/S197-1.jpg"
+  ],
+  "blurb": "Verdi is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 95,
+  "bestseller": false
+ },
+ {
+  "code": "S198",
+  "slug": "winslow-s198",
+  "name": "Winslow Bed",
+  "category": "beds",
+  "collection": "Orvieto",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2330x1960x1050mm",
+  "images": [
+   "/products/S198-1.jpg"
+  ],
+  "blurb": "Winslow is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 96,
+  "bestseller": false
+ },
+ {
+  "code": "S199",
+  "slug": "yates-s199",
+  "name": "Yates Bed",
+  "category": "beds",
+  "collection": "Orvieto",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2200x1910x1000mm",
+  "images": [
+   "/products/S199-1.jpg"
+  ],
+  "blurb": "Yates is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 97,
+  "bestseller": false
+ },
+ {
+  "code": "S200",
+  "slug": "aria-s200",
+  "name": "Aria Bed",
+  "category": "beds",
+  "collection": "Orvieto",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2330x1960x1050mm",
+  "images": [
+   "/products/S200-1.jpg"
+  ],
+  "blurb": "Aria is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 98,
+  "bestseller": false
+ },
+ {
+  "code": "S201",
+  "slug": "bellano-s201",
+  "name": "Bellano Bed",
+  "category": "beds",
+  "collection": "Orvieto",
+  "config": "King / Queen",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "2200x1910x1000mm",
+  "images": [
+   "/products/S201-1.jpg"
+  ],
+  "blurb": "Bellano is an upholstered bed with a deep, softly tapered headboard. Available in king and queen, with an optional hydraulic storage base that opens the full footprint of the frame.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Optional hydraulic storage base",
+   "Slatted base included",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 99,
+  "bestseller": true
+ },
+ {
+  "code": "S202",
+  "slug": "calder-s202",
+  "name": "Calder Coffee Table",
+  "category": "tables",
+  "collection": "Orvieto",
+  "config": "Coffee Table",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "1300x700x300mm",
+  "images": [
+   "/products/S202-1.jpg"
+  ],
+  "blurb": "Calder is a coffee table cut and finished in our own workshop, sized to work with the seating depths across the Craftique range.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Hand-finished edge profile",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 100,
+  "bestseller": false
+ },
+ {
+  "code": "S203",
+  "slug": "dune-s203",
+  "name": "Dune Coffee Table",
+  "category": "tables",
+  "collection": "Nord",
+  "config": "Coffee Table",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "1384x684x350mm",
+  "images": [
+   "/products/S203-1.jpg"
+  ],
+  "blurb": "Dune is a coffee table cut and finished in our own workshop, sized to work with the seating depths across the Craftique range.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Hand-finished edge profile",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 101,
+  "bestseller": false
+ },
+ {
+  "code": "S204",
+  "slug": "elms-s204",
+  "name": "Elms Coffee Table",
+  "category": "tables",
+  "collection": "Nord",
+  "config": "Coffee Table",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "1000x350mm",
+  "images": [
+   "/products/S204-1.jpg"
+  ],
+  "blurb": "Elms is a coffee table cut and finished in our own workshop, sized to work with the seating depths across the Craftique range.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Hand-finished edge profile",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 102,
+  "bestseller": false
+ },
+ {
+  "code": "S205",
+  "slug": "faro-s205",
+  "name": "Faro Coffee Table",
+  "category": "tables",
+  "collection": "Nord",
+  "config": "Coffee Table",
+  "seats": null,
+  "width": null,
+  "depth": null,
+  "height": null,
+  "dims": "1380x780x300mm",
+  "images": [
+   "/products/S205-1.jpg"
+  ],
+  "blurb": "Faro is a coffee table cut and finished in our own workshop, sized to work with the seating depths across the Craftique range.",
+  "features": [
+   "Kiln-dried solid hardwood frame",
+   "High-density moulded foam core",
+   "Hand-finished edge profile",
+   "Made to order in 4–6 weeks",
+   "10-year frame warranty available"
+  ],
+  "rank": 103,
+  "bestseller": false
+ }
+]
