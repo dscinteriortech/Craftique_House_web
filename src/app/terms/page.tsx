@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { PageHeader } from "@/components/PageHeader";
 import { LegalNotice, LegalBody } from "@/components/Legal";
 import { SITE } from "@/lib/site";
 
@@ -13,7 +12,7 @@ export const metadata: Metadata = {
 export default function TermsPage() {
   return (
     <>
-      <PageHeader eyebrow="Legal" title="Terms of Use" />
+      <h1 className="sr-only">Terms of use</h1>
       <LegalBody>
         <LegalNotice />
 

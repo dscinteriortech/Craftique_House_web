@@ -1,0 +1,12 @@
+# Old addresses from the first version of the site → their new homes
+/shop /portfolio 301
+/manufacturing /workshop 301
+/craftsmanship /workshop 301
+/customisation /workshop 301
+/faq /contact 301
+/tell-us-about-your-room /enquire 301
+/cart /portfolio 301
+/checkout /portfolio 301
+/wishlist /portfolio 301
+/shop/* /portfolio/:splat 301
+/product/* /piece/:splat 301

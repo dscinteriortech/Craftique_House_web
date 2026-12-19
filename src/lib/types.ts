@@ -60,4 +60,6 @@ export interface Product {
   /** Sort key for "new arrivals" style rails. */
   rank: number;
   bestseller: boolean;
+  /** Set true to keep a piece out of the site (e.g. until real photos exist). */
+  hidden?: boolean;
 }

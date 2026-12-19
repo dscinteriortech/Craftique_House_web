@@ -14,13 +14,15 @@ checkout.
 
 ```bash
 npm install
-npm run dev      # http://localhost:3000
-npm run build    # production build — 135 static pages
-npm start        # serve the production build
+npm run dev        # http://localhost:3000
+npm run build      # static export to ./out (128 pages) + prefetch-file fix
 npm run lint
+npm run deploy     # build + wrangler deploy (normally Cloudflare does this on git push)
 ```
 
-Node 20+ required.
+Node 20+ required. The site is a **static export** hosted on Cloudflare Workers
+(static assets). Pushing to `main` on GitHub triggers a build and deploy.
+Config: `wrangler.jsonc`, `public/_redirects`.
 
 ---
 
@@ -30,18 +32,33 @@ Node 20+ required.
 
 | Route | What it is |
 |---|---|
-| `/` | Homepage — hero, categories, manufacturing proof, bestsellers, process, reviews |
-| `/shop` | The full portfolio — all 104 pieces, filterable (URL kept from the store version) |
-| `/shop/[category]` | Sofas · Beds · Chairs · Tables |
-| `/product/[slug]` | **Piece page with the options explorer** |
-| `/collections`, `/collections/[name]` | 10 curated collections |
-| `/customisation` | Every option we offer |
-| `/tell-us-about-your-room` | **4-step project enquiry** — the main enquiry funnel |
-| `/manufacturing` | Six production stages — the "we're a factory" story |
-| `/craftsmanship` | Materials, fabric library, honest trade-offs |
-| `/about`, `/contact`, `/faq` | |
-| `/privacy`, `/terms` | Drafts (terms are now "Terms of Use") — **need legal review before launch** |
-| `/sitemap.xml`, `/robots.txt` | Generated automatically from the catalogue |
+| `/` | Home: hero slideshow, categories, featured rail, "how a piece is made" scroll story, fabric picker, counters, collections, CTA |
+| `/portfolio`, `/portfolio/[category]` | The full portfolio, filterable (by type, wall width, collection) |
+| `/piece/[slug]` | A piece, with swipe gallery, lightbox and the options explorer |
+| `/collections`, `/collections/[name]` | The curated collections |
+| `/workshop` | How we make things (frame, foam, upholstery, finish) and what can be customised |
+| `/about`, `/contact` | Contact page includes the FAQ |
+| `/enquire` | 4-step project enquiry, sent by WhatsApp or email |
+| `/privacy`, `/terms` | Drafts. **Need legal review before launch** |
+
+Old URLs (`/shop`, `/product/...`, `/faq`, `/manufacturing`, ...) 301-redirect
+via `public/_redirects`.
+
+### Design
+
+Colours come from the logo: petrol teal and amber on warm ivory. Tokens live in
+`src/app/globals.css` (`@theme`). Fonts: Instrument Serif and Manrope.
+Motion uses no animation library: IntersectionObserver reveals (`Motion.tsx`),
+CSS scroll-driven animations where supported, and `prefers-reduced-motion` is
+respected.
+
+### Images
+
+Originals are in `assets/products-src/` (not deployed). Run
+`node scripts/optimize-images.mjs` to regenerate the WebP files in
+`public/img/p/` (a full-size and a 480px version of each). `src/lib/image-loader.ts`
+maps the `/products/X.jpg` paths in `products.json` onto them. After adding a
+photo, put the original in `assets/products-src/` and re-run the script.
 
 ### The options explorer
 
@@ -79,7 +96,7 @@ guide. In short:
 | Phone, WhatsApp number, address, email | `src/lib/site.ts` |
 | Colours and typography | `src/app/globals.css` |
 
-Product photos live in `public/products/`, named `<CODE>-1.jpg` (main) through
+Product photos live in `assets/products-src/`, named `<CODE>-1.jpg` (main) through
 `-4.jpg` (thumbnails).
 
 ### ⚠️ Before launch
@@ -123,7 +140,7 @@ any headless CMS) and every page keeps working — the `Product` type in
 
 ## SEO
 
-- Static generation for all 135 pages
+- Static generation for all 128 pages
 - Per-product `<title>`, description and Open Graph image
 - `schema.org` markup: `Organization` + `LocalBusiness`, `Product` (no
   offers), `BreadcrumbList`, `FAQPage`

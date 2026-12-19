@@ -32,7 +32,7 @@ Open `src/data/products.json`. Each product looks like this:
 | Field | What it does | Notes |
 |---|---|---|
 | `code` | Your catalogue code | Must be unique |
-| `slug` | The web address | `/product/<slug>` — don't change it after launch, it breaks links and SEO |
+| `slug` | The web address | `/piece/<slug>` — don't change it after launch, it breaks links and SEO |
 | `name` | Shown everywhere | |
 | `category` | Which portfolio page it appears on | `sofas`, `beds`, `chairs`, `tables` |
 | `collection` | Groups it under /collections | Any name |
@@ -42,9 +42,10 @@ Open `src/data/products.json`. Each product looks like this:
 | `images` | Paths under `public/` | First image is the main one; the rest become thumbnails |
 | `blurb` | The description paragraph | |
 | `features` | Bullet list on the PDP | |
+| `hidden` | `true` removes the piece from the site without deleting it (used for the four table entries whose photos were wrong) | |
 | `bestseller` | `true` shows a "Featured" badge and features it on the homepage | |
 
-**To add a product:** drop the photos into `public/products/`, then copy an
+**To add a product:** drop the photos into `assets/products-src/`, run `node scripts/optimize-images.mjs`, then copy an
 existing block in `products.json`, change the values, and save.
 
 **To reorder the portfolio:** change `rank` (lower shows first) or set `bestseller`

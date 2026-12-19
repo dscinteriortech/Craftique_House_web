@@ -1,135 +1,104 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageHeader } from "@/components/PageHeader";
+import { PageHero } from "@/components/PageHero";
+import { Words } from "@/components/Words";
+import { byCode } from "@/lib/catalogue";
 import { SITE, waLink } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact us",
-  description: `Talk to ${SITE.name} — WhatsApp, phone or email. Request fabric swatches, arrange a workshop visit, or tell us about a project.`,
+  title: "Contact",
+  description: `Talk to ${SITE.name} — WhatsApp, phone or email. Ask a question, request fabric swatches, arrange a workshop visit or start a project.`,
   alternates: { canonical: "/contact" },
 };
 
-const ROUTES = [
-  {
-    title: "WhatsApp",
-    body: "Fastest way to reach us. Send a photo of the room and we'll reply with suggestions.",
-    action: "Open WhatsApp",
-    href: waLink(`Hi ${SITE.name}, I have a question.`),
-    external: true,
-    primary: true,
-  },
-  {
-    title: "Phone",
-    body: SITE.hours,
-    action: SITE.phone,
-    href: `tel:${SITE.phone.replace(/\s/g, "")}`,
-  },
-  {
-    title: "Email",
-    body: "For detailed enquiries, drawings and contract work.",
-    action: SITE.email,
-    href: `mailto:${SITE.email}`,
-  },
+const FAQ: [string, string][] = [
+  ["Can you build to an exact size?", "Yes. Give us the width in centimetres and we build to it. It is the main advantage of working with a manufacturer."],
+  ["Can a layout be changed?", "Yes. Mirror the chaise, add a seat or an ottoman, or split a long run into modules that fit through your stairwell."],
+  ["What if I want something that isn't in the portfolio?", "We build bespoke from a sketch, a photograph, or just dimensions and a description. Our team draws it, and nothing is built until you approve."],
+  ["Can I see the fabric first?", "Yes. We can post physical swatches anywhere in India. No screen shows fabric accurately, so we'd rather you saw the real cloth in your own light."],
+  ["How long does a piece take?", "Typically four to six weeks, longer for fully bespoke work. Everything is made to order."],
+  ["Do you deliver across India?", "Yes. Our own team delivers and assembles, then takes the packaging away."],
+  ["What if it won't fit through the door?", "Tell us early and we build it in modules that will. It's the most common problem with large sofas, and entirely avoidable if we know in advance."],
+  ["How do I clean the upholstery?", "Covers are removable and dry-cleanable. Blot spills straight away rather than rubbing, which pushes the stain into the weave."],
 ];
 
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQ.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+};
+
 export default function ContactPage() {
+  const ways = [
+    { t: "WhatsApp", d: "The fastest way. Send a photo of the room and we'll reply with ideas.", a: "Open WhatsApp", h: waLink(`Hi ${SITE.name}, I have a question.`), ext: true },
+    { t: "Phone", d: SITE.hours, a: SITE.phone, h: `tel:${SITE.phone.replace(/\s/g, "")}` },
+    { t: "Email", d: "For drawings, details and contract work.", a: SITE.email, h: `mailto:${SITE.email}` },
+  ];
   return (
     <>
-      <PageHeader
-        eyebrow="Get in touch"
-        title="Talk to the people who build it"
-        intro="No call centre and no chatbot. Messages reach the team in the workshop, which is why we can usually answer a question about construction on the spot."
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <PageHero
+        eyebrow="Contact"
+        title="Let's *talk*"
+        intro="Messages reach the team in the workshop, so we can usually answer a question about construction on the spot."
+        image={byCode("S106")?.images[0]}
       />
 
-      <section className="mx-auto max-w-[1400px] px-4 py-14 sm:px-6 lg:px-8">
-        <div className="grid gap-5 md:grid-cols-3">
-          {ROUTES.map((r, i) => (
-            <div
-              key={r.title}
-              className={`reveal border p-7 ${
-                r.primary ? "border-emerald-800 bg-emerald-50" : "border-line"
-              }`}
-              style={{ transitionDelay: `${i * 60}ms` }}
-            >
-              <h2 className="font-display text-2xl text-ink">{r.title}</h2>
-              <p className="mt-2.5 text-sm leading-relaxed text-ink-soft">{r.body}</p>
+      <section className="on-light bg-ivory">
+        <div className="mx-auto max-w-[1400px] px-5 py-14 sm:px-8 lg:py-24">
+          <div className="grid gap-4 md:grid-cols-3">
+            {ways.map((w, i) => (
               <a
-                href={r.href}
-                {...(r.external
-                  ? { target: "_blank", rel: "noopener noreferrer" }
-                  : {})}
-                className={`mt-5 inline-block px-6 py-3 text-[0.7rem] tracking-[0.12em] uppercase transition-colors ${
-                  r.primary
-                    ? "bg-emerald-800 text-bone hover:bg-emerald-700"
-                    : "border border-emerald-800 text-emerald-800 hover:bg-emerald-50"
-                }`}
+                key={w.t}
+                href={w.h}
+                {...(w.ext ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                data-reveal
+                style={{ "--d": i } as React.CSSProperties}
+                className="group flex min-h-56 flex-col justify-between border border-ink/12 p-7 transition-colors hover:border-brand hover:bg-brand hover:text-ivory"
               >
-                {r.action}
+                <div>
+                  <p className="font-display text-4xl">{w.t}</p>
+                  <p className="mt-3 max-w-xs text-sm leading-relaxed opacity-70">{w.d}</p>
+                </div>
+                <span className="mt-8 flex items-center justify-between text-sm font-semibold">
+                  {w.a}
+                  <span aria-hidden="true" className="text-gold-ink transition-transform duration-500 group-hover:translate-x-1 group-hover:text-gold">→</span>
+                </span>
               </a>
-            </div>
-          ))}
-        </div>
-
-        <div className="mt-14 grid gap-10 lg:grid-cols-2 lg:gap-16">
-          <div className="reveal">
-            <p className="eyebrow rule-gold text-ink-muted">The workshop</p>
-            <h2 className="font-display mt-4 text-3xl text-ink">Visit us</h2>
-            <address className="mt-5 space-y-1.5 not-italic text-sm text-ink-soft">
-              <p>{SITE.address.street}</p>
-              <p>
-                {SITE.address.city}, {SITE.address.region} {SITE.address.postal}
-              </p>
-              <p className="pt-2 text-ink-muted">{SITE.hours}</p>
-            </address>
-            <p className="mt-5 max-w-md text-sm leading-relaxed text-ink-soft">
-              We don&apos;t run a showroom — you would be visiting the production floor.
-              Message us first so someone is free to walk you round properly.
-            </p>
-            <a
-              href={waLink(`Hi ${SITE.name}, I'd like to visit the workshop.`)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-6 inline-block bg-emerald-800 px-7 py-3.5 text-[0.72rem] tracking-[0.14em] uppercase text-bone"
-            >
-              Arrange a visit
-            </a>
+            ))}
           </div>
 
-          <div className="reveal space-y-5">
-            <p className="eyebrow rule-gold text-ink-muted">Common requests</p>
-            {[
-              ["Fabric swatches", "We can post the actual cloth anywhere in India.", waLink("Hi, please send me fabric swatches.")],
-              ["Start a project", "Send dimensions and a photo — we'll draw up a layout.", "/tell-us-about-your-room"],
-              ["Bulk & contract", "Hotels, offices and developers — we work at volume.", `mailto:${SITE.email}?subject=Contract enquiry`],
-            ].map(([title, body, href]) => {
-              const ext = href.startsWith("http") || href.startsWith("mailto");
-              const cls =
-                "flex items-center justify-between gap-4 border-t border-line pt-4 text-left transition-colors hover:text-emerald-800";
-              const inner = (
-                <>
-                  <span>
-                    <span className="block font-display text-lg text-ink">{title}</span>
-                    <span className="mt-0.5 block text-sm text-ink-soft">{body}</span>
-                  </span>
-                  <span className="shrink-0 text-emerald-800">→</span>
-                </>
-              );
-              return ext ? (
-                <a
-                  key={title}
-                  href={href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={cls}
-                >
-                  {inner}
-                </a>
-              ) : (
-                <Link key={title} href={href} className={cls}>
-                  {inner}
-                </Link>
-              );
-            })}
+          <div className="mt-16 grid gap-10 border-t border-line pt-14 lg:grid-cols-[1fr_1.6fr] lg:gap-24">
+            <div>
+              <p data-reveal="fade" className="eyebrow text-gold-ink">Visit</p>
+              <h2 data-reveal className="font-display t-2 mt-4 text-ink">The workshop</h2>
+              <address data-reveal className="mt-5 text-base not-italic leading-relaxed text-ink-soft">
+                {SITE.address.street}
+                <br />
+                {SITE.address.city}, {SITE.address.region} {SITE.address.postal}
+                <br />
+                <span className="text-ink-muted">{SITE.hours}</span>
+              </address>
+              <div data-reveal className="mt-7">
+                <Link href="/enquire" className="btn btn-dark">Start a project</Link>
+              </div>
+            </div>
+
+            <div>
+              <p data-reveal="fade" className="eyebrow text-gold-ink">Questions</p>
+              <Words text="Good to *know*" className="t-2 mt-4 text-ink" />
+              <div className="mt-8 divide-y divide-line border-y border-line">
+                {FAQ.map(([q, a]) => (
+                  <details key={q} className="group py-1">
+                    <summary className="flex cursor-pointer items-start justify-between gap-6 py-5">
+                      <span className="text-base font-semibold text-ink">{q}</span>
+                      <span className="plus mt-0.5 shrink-0 text-2xl leading-none text-gold-ink transition-transform duration-300">+</span>
+                    </summary>
+                    <p className="max-w-xl pb-6 pr-8 text-sm leading-relaxed text-ink-soft">{a}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>

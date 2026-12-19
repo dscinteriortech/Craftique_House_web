@@ -1,24 +1,31 @@
-import type { Metadata } from "next";
-import { Cormorant_Garamond, Inter } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Instrument_Serif, Manrope } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { WhatsAppFab } from "@/components/WhatsAppFab";
-import { Reveal } from "@/components/Reveal";
+import { Motion } from "@/components/Motion";
 import { SITE } from "@/lib/site";
 
-const display = Cormorant_Garamond({
+const display = Instrument_Serif({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
+  weight: "400",
+  style: ["normal", "italic"],
   variable: "--font-display",
   display: "swap",
 });
 
-const sans = Inter({
+const sans = Manrope({
   subsets: ["latin"],
   variable: "--font-sans",
   display: "swap",
 });
+
+export const viewport: Viewport = {
+  themeColor: "#012b39",
+  width: "device-width",
+  initialScale: 1,
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -28,12 +35,12 @@ export const metadata: Metadata = {
   },
   description: SITE.description,
   keywords: [
-    "furniture manufacturer portfolio",
-    "modular sofa manufacturer India",
-    "custom furniture manufacturer",
+    "furniture manufacturer India",
+    "custom sofa maker",
+    "modular sofas",
     "upholstered beds",
-    "furniture design portfolio",
-    "bespoke sofa maker",
+    "bespoke furniture",
+    "furniture portfolio",
   ],
   openGraph: {
     type: "website",
@@ -42,13 +49,13 @@ export const metadata: Metadata = {
     description: SITE.description,
     url: SITE.url,
     locale: "en_IN",
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: SITE.name }],
   },
-  twitter: { card: "summary_large_image" },
+  twitter: { card: "summary_large_image", images: ["/og.jpg"] },
   robots: { index: true, follow: true },
   alternates: { canonical: "/" },
 };
 
-/** Organisation markup so Google understands you manufacture. */
 const orgSchema = {
   "@context": "https://schema.org",
   "@type": ["Organization", "LocalBusiness"],
@@ -72,7 +79,13 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-IN" className={`${display.variable} ${sans.variable}`}>
+    <html lang="en-IN" className={`${display.variable} ${sans.variable}`} suppressHydrationWarning>
+      <head>
+        {/* Marks the page as JS-capable before first paint, so scroll
+            animations never flash and nothing is hidden if JS fails. */}
+        <script dangerouslySetInnerHTML={{ __html:
+              "document.documentElement.classList.add('js');setTimeout(function(){if(!window.__m)document.documentElement.classList.remove('js')},4000)" }} />
+      </head>
       <body className="min-h-screen antialiased">
         <script
           type="application/ld+json"
@@ -80,15 +93,16 @@ export default function RootLayout({
         />
         <a
           href="#main"
-          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:bg-emerald-800 focus:px-4 focus:py-2 focus:text-bone"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-gold focus:px-4 focus:py-2 focus:text-brand-deep"
         >
           Skip to content
         </a>
+        <div className="progress-bar" aria-hidden="true" />
         <Header />
         <main id="main">{children}</main>
         <Footer />
         <WhatsAppFab />
-        <Reveal />
+        <Motion />
       </body>
     </html>
   );

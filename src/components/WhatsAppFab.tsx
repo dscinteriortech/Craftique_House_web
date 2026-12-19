@@ -4,24 +4,21 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { SITE, waLink } from "@/lib/site";
 
-/**
- * Floating WhatsApp button. Appears after a short scroll so it doesn't
- * fight the hero, and carries the current page in the pre-filled message
- * so your team knows what the customer was looking at.
- */
+/** Floating WhatsApp button. Appears after a short scroll; hidden on piece pages,
+ *  which carry their own enquiry bar. */
 export function WhatsAppFab() {
   const path = usePathname();
   const [show, setShow] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setShow(window.scrollY > 400);
+    const onScroll = () => setShow(window.scrollY > 500);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const context =
-    path === "/" ? "" : ` (I was looking at ${SITE.url}${path})`;
+  if (path.startsWith("/piece/")) return null;
+  const context = path === "/" ? "" : ` (I was looking at ${SITE.url}${path})`;
 
   return (
     <a
@@ -29,8 +26,8 @@ export function WhatsAppFab() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with us on WhatsApp"
-      className={`fixed bottom-5 right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-ink/20 transition-all duration-300 hover:scale-105 ${
-        show ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-4 opacity-0"
+      className={`fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-black/25 transition-all duration-500 hover:scale-105 ${
+        show ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-6 opacity-0"
       }`}
     >
       <svg viewBox="0 0 24 24" className="h-7 w-7" fill="currentColor">

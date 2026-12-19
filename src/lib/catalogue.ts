@@ -2,9 +2,10 @@ import raw from "@/data/products.json";
 import type { CategorySlug, Product } from "./types";
 import { OPTION_GROUPS } from "./options";
 
-export const PRODUCTS = raw as Product[];
+/** Everything shown on the site. Pieces flagged `hidden` in products.json are left out. */
+export const PRODUCTS = (raw as Product[]).filter((p) => !p.hidden);
 
-export const CATEGORIES: {
+const ALL_CATEGORIES: {
   slug: CategorySlug;
   label: string;
   plural: string;
@@ -14,27 +15,32 @@ export const CATEGORIES: {
     slug: "sofas",
     label: "Sofa",
     plural: "Sofas",
-    blurb: "Modular seating built around your room, not the other way round.",
+    blurb: "Modular seating, built to fit the room.",
   },
   {
     slug: "beds",
     label: "Bed",
     plural: "Beds",
-    blurb: "Upholstered frames with optional full-footprint storage.",
+    blurb: "Upholstered frames, with optional storage.",
   },
   {
     slug: "chairs",
     label: "Accent Chair",
     plural: "Chairs",
-    blurb: "Compact seating in the same upholstery library as our sofas.",
+    blurb: "Compact seating in the same fabrics as our sofas.",
   },
   {
     slug: "tables",
     label: "Coffee Table",
     plural: "Tables",
-    blurb: "Cut and finished in our workshop to match our seating heights.",
+    blurb: "Cut and finished in our workshop.",
   },
 ];
+
+/** Only categories that currently have visible pieces. */
+export const CATEGORIES = ALL_CATEGORIES.filter((c) =>
+  PRODUCTS.some((p) => p.category === c.slug),
+);
 
 export function getProduct(slug: string): Product | undefined {
   return PRODUCTS.find((p) => p.slug === slug);
@@ -91,4 +97,8 @@ export function describeSelections(
     if (labels.length) lines.push(`${g.label}: ${labels.join(", ")}`);
   }
   return lines;
+}
+
+export function byCode(code: string): Product | undefined {
+  return PRODUCTS.find((p) => p.code === code);
 }

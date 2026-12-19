@@ -7,8 +7,8 @@
  */
 export function LegalNotice() {
   return (
-    <div className="not-prose mb-10 border border-gold-300 bg-gold-50 p-5">
-      <p className="text-[0.7rem] tracking-[0.12em] uppercase text-emerald-800">
+    <div className="not-prose mb-10 border border-gold bg-sand p-5">
+      <p className="text-[0.7rem] tracking-[0.12em] uppercase text-brand">
         Template — needs legal review
       </p>
       <p className="mt-2 text-sm leading-relaxed text-ink-soft">
@@ -22,19 +22,19 @@ export function LegalNotice() {
 
 export function LegalBody({ children }: { children: React.ReactNode }) {
   return (
-    <section className="mx-auto max-w-3xl px-4 py-14 sm:px-6 lg:px-8">
+    <section className="on-light bg-ivory"><div className="mx-auto max-w-3xl px-5 py-14 pt-[calc(var(--header-h)+3rem)] sm:px-8">
       <div
         className="
-          [&>h2]:font-display [&>h2]:mt-10 [&>h2]:text-2xl [&>h2]:text-emerald-800
+          [&>h2]:font-display [&>h2]:mt-10 [&>h2]:text-2xl [&>h2]:text-brand
           [&>h3]:font-display [&>h3]:mt-7 [&>h3]:text-lg [&>h3]:text-ink
           [&>p]:mt-3 [&>p]:text-sm [&>p]:leading-relaxed [&>p]:text-ink-soft
           [&>ul]:mt-3 [&>ul]:space-y-1.5 [&>ul]:pl-5 [&>ul>li]:list-disc
           [&>ul>li]:text-sm [&>ul>li]:leading-relaxed [&>ul>li]:text-ink-soft
-          [&_a]:text-emerald-800 [&_a]:underline [&_a]:underline-offset-2
+          [&_a]:text-brand [&_a]:underline [&_a]:underline-offset-2
         "
       >
         {children}
       </div>
-    </section>
+    </div></section>
   );
 }

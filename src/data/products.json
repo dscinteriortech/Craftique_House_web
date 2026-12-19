@@ -2960,7 +2960,8 @@
    "10-year frame warranty available"
   ],
   "rank": 100,
-  "bestseller": false
+  "bestseller": false,
+  "hidden": true
  },
  {
   "code": "S203",
@@ -2986,7 +2987,8 @@
    "10-year frame warranty available"
   ],
   "rank": 101,
-  "bestseller": false
+  "bestseller": false,
+  "hidden": true
  },
  {
   "code": "S204",
@@ -3012,7 +3014,8 @@
    "10-year frame warranty available"
   ],
   "rank": 102,
-  "bestseller": false
+  "bestseller": false,
+  "hidden": true
  },
  {
   "code": "S205",
@@ -3038,6 +3041,7 @@
    "10-year frame warranty available"
   ],
   "rank": 103,
-  "bestseller": false
+  "bestseller": false,
+  "hidden": true
  }
 ]

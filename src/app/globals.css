@@ -2,37 +2,34 @@
 
 /* ============================================================
    The Craftique House — design tokens
-   Palette taken from the printed catalogue: deep emerald + gold.
+   Taken from the logo: deep petrol teal + warm amber gold.
+   Change a colour here and the whole site follows.
    ============================================================ */
 @theme {
-  --color-emerald-deep: #0B4A3F;
-  --color-emerald-900: #073A31;
-  --color-emerald-800: #0B4A3F;
-  --color-emerald-700: #11685A;
-  --color-emerald-600: #1B8574;
-  --color-emerald-50: #EEF5F3;
+  --color-brand-deep: #01202b;
+  --color-brand: #012b39;
+  --color-brand-soft: #0a4254;
+  --color-brand-mist: #dbe7ea;
 
-  --color-gold-500: #C9A227;
-  --color-gold-400: #D9B54A;
-  --color-gold-300: #E5CB80;
-  --color-gold-50: #FBF6E9;
+  --color-gold: #e9a749;
+  --color-gold-soft: #f2c47f;
+  --color-gold-ink: #94610f; /* gold dark enough to read on ivory */
 
-  --color-bone: #FBF8F1;
-  --color-bone-dark: #F2EDE2;
-  --color-ink: #1A1A18;
-  --color-ink-soft: #4A4A46;
-  --color-ink-muted: #7C7C74;
-  --color-line: #E3DDD0;
+  --color-ivory: #f8f4ec;
+  --color-sand: #eee6d6;
+  --color-ink: #0b1c24;
+  --color-ink-soft: #3b4e56;
+  --color-ink-muted: #6a7b82;
+  --color-line: #ded5c2;
 
-  --font-display: var(--font-display), "Times New Roman", serif;
+  --font-display: var(--font-display), Georgia, serif;
   --font-sans: var(--font-sans), system-ui, sans-serif;
 
-  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 :root {
-  --background: var(--color-bone);
-  --foreground: var(--color-ink);
+  --header-h: 4.25rem;
   color-scheme: light;
 }
 
@@ -41,81 +38,272 @@
 }
 
 html {
-  scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: var(--color-ivory);
+  color: var(--color-ink);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+  overflow-x: clip;
 }
 
-/* Editorial headings — the "premium furniture" voice */
+img {
+  -webkit-user-drag: none;
+}
+
+/* ---------- type ---------- */
 .font-display {
   font-family: var(--font-display);
   font-weight: 400;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.012em;
+  line-height: 1.04;
+}
+.font-display em {
+  font-style: italic;
+  color: var(--color-gold);
+}
+.on-light .font-display em,
+.font-display.em-ink em {
+  color: var(--color-gold-ink);
 }
 
 .eyebrow {
-  font-size: 0.6875rem;
-  letter-spacing: 0.18em;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
-  font-weight: 500;
+  font-weight: 600;
 }
 
-/* Thin gold rule used under section eyebrows in the catalogue */
-.rule-gold::after {
-  content: "";
-  display: block;
-  width: 3rem;
-  height: 1px;
-  margin-top: 0.75rem;
-  background: var(--color-gold-500);
-}
+/* Fluid headline sizes: comfortable on a 360px phone, bold on a desktop */
+.h-hero { font-size: clamp(2.75rem, 9vw, 7.5rem); }
+.t-1 { font-size: clamp(2.25rem, 6vw, 4.75rem); }
+.t-2 { font-size: clamp(1.9rem, 4.4vw, 3.4rem); }
+.t-3 { font-size: clamp(1.4rem, 2.6vw, 2rem); }
 
-/* Reveal-on-scroll (progressive enhancement: visible without JS) */
-.reveal {
+/* ---------- buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 3.1rem;
+  padding: 0 1.75rem;
+  font-size: 0.74rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 600;
+  border: 1px solid transparent;
+  transition: background-color 0.3s var(--ease-out), color 0.3s var(--ease-out),
+    border-color 0.3s var(--ease-out), transform 0.3s var(--ease-out);
+  -webkit-tap-highlight-color: transparent;
+}
+.btn:active { transform: scale(0.98); }
+.btn-gold { background: var(--color-gold); color: var(--color-brand-deep); }
+.btn-gold:hover { background: var(--color-gold-soft); }
+.btn-dark { background: var(--color-brand); color: var(--color-ivory); }
+.btn-dark:hover { background: var(--color-brand-soft); }
+.btn-line { border-color: currentColor; }
+.btn-line:hover { background: var(--color-gold); border-color: var(--color-gold); color: var(--color-brand-deep); }
+
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.74rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding-bottom: 0.35rem;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1px no-repeat;
+  transition: background-size 0.4s var(--ease-out), gap 0.3s var(--ease-out);
+}
+.link-arrow:hover { gap: 1rem; background-size: 40% 1px; }
+
+/* ---------- reveal on scroll ----------
+   Content is visible without JS; the observer only adds the motion. */
+.js [data-reveal] {
   opacity: 0;
-  transform: translateY(18px);
-  transition:
-    opacity 0.7s var(--ease-out-quint),
-    transform 0.7s var(--ease-out-quint);
+  transform: translate3d(0, 28px, 0);
+  transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out);
+  transition-delay: calc(var(--d, 0) * 90ms);
 }
-.reveal.in {
-  opacity: 1;
-  transform: none;
+.js [data-reveal="fade"] { transform: none; }
+.js [data-reveal="left"] { transform: translate3d(-36px, 0, 0); }
+.js [data-reveal="right"] { transform: translate3d(36px, 0, 0); }
+.js [data-reveal].in { opacity: 1; transform: none; }
+
+/* Images unveil: a curtain in the page colour slides away, then the photo settles.
+   (Transforms only — and the element itself is never clipped, so it can be observed.) */
+.js [data-reveal="clip"] { opacity: 1; transform: none; position: relative; overflow: hidden; }
+.js [data-reveal="clip"]::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  z-index: 5;
+  background: var(--curtain, var(--color-ivory));
+  transform-origin: 50% 0;
+  transition: transform 1.25s var(--ease-out);
+  transition-delay: calc(var(--d, 0) * 90ms);
+  pointer-events: none;
 }
-@media (prefers-reduced-motion: reduce) {
-  .reveal {
-    opacity: 1;
-    transform: none;
-    transition: none;
+.js [data-reveal="clip"].in::after { transform: scaleY(0); }
+.js [data-reveal="clip"] img { transform: scale(1.12); transition: transform 1.8s var(--ease-out); }
+.js [data-reveal="clip"].in img { transform: scale(1); }
+
+/* Headline: words rise one after another */
+.words .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.12em; margin-bottom: -0.12em; }
+.words .w > span { display: inline-block; }
+.js .words .w > span {
+  transform: translate3d(0, 110%, 0);
+  transition: transform 1s var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 60ms + var(--base, 0ms));
+}
+.js .words.in .w > span { transform: none; }
+
+/* ---------- scroll-driven effects (progressive: only where supported) ---------- */
+@supports (animation-timeline: view()) {
+  .parallax {
+    animation: parallax linear both;
+    animation-timeline: view();
   }
-  html {
-    scroll-behavior: auto;
+  @keyframes parallax {
+    from { transform: translate3d(0, -7%, 0) scale(1.14); }
+    to { transform: translate3d(0, 7%, 0) scale(1.14); }
   }
+
+  /* hero image drifts as the page scrolls away */
+  .parallax-exit {
+    animation: parallax-exit linear both;
+    animation-timeline: view();
+    animation-range: exit 0% exit 100%;
+  }
+  @keyframes parallax-exit {
+    from { transform: translate3d(0, 0, 0) scale(1.08); }
+    to { transform: translate3d(0, 14%, 0) scale(1.08); }
+  }
+
+  .scrub-words .sw {
+    animation: scrub-word linear both;
+    animation-timeline: view();
+    animation-range: entry 20% cover 42%;
+  }
+  @keyframes scrub-word {
+    from { opacity: 0.16; }
+    to { opacity: 1; }
+  }
+
+  .progress-bar {
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: 2px;
+    z-index: 70;
+    background: var(--color-gold);
+    transform-origin: 0 50%;
+    animation: grow linear both;
+    animation-timeline: scroll(root);
+  }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+}
+@supports not (animation-timeline: view()) {
+  .progress-bar { display: none; }
 }
 
-/* Hide scrollbar on horizontal rails while keeping it scrollable */
-.no-bar {
+/* ---------- hero slideshow (pure CSS, no JS) ---------- */
+.hero-slide { opacity: 0; animation: hero-fade 24s infinite; }
+.hero-slide:nth-child(1) { animation-delay: -1s; } /* already visible on first paint */
+.hero-slide:nth-child(2) { animation-delay: 5s; }
+.hero-slide:nth-child(3) { animation-delay: 11s; }
+.hero-slide:nth-child(4) { animation-delay: 17s; }
+.hero-slide > div { animation: hero-zoom 24s linear infinite; animation-delay: inherit; }
+@keyframes hero-fade {
+  0% { opacity: 0; }
+  4% { opacity: 1; }
+  25% { opacity: 1; }
+  30% { opacity: 0; }
+  100% { opacity: 0; }
+}
+@keyframes hero-zoom {
+  0% { transform: scale(1.02); }
+  30% { transform: scale(1.12); }
+  100% { transform: scale(1.12); }
+}
+
+/* ---------- marquee ---------- */
+.marquee { display: flex; width: max-content; animation: marquee 38s linear infinite; }
+.marquee-slow { animation-duration: 70s; }
+.marquee-rev { animation-direction: reverse; }
+@keyframes marquee { to { transform: translate3d(-50%, 0, 0); } }
+.marquee-wrap:hover .marquee { animation-play-state: paused; }
+
+.outline-text {
+  -webkit-text-stroke: 1px rgb(255 255 255 / 0.35);
+  color: transparent;
+  transition: color 0.4s var(--ease-out), -webkit-text-stroke-color 0.4s var(--ease-out);
+}
+a:hover > .outline-text, .outline-text:hover { color: var(--color-gold); -webkit-text-stroke-color: var(--color-gold); }
+
+/* ---------- horizontal rails ---------- */
+.rail {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
-  -ms-overflow-style: none;
 }
-.no-bar::-webkit-scrollbar {
-  display: none;
-}
+.rail::-webkit-scrollbar { display: none; }
+.rail > * { scroll-snap-align: start; flex: 0 0 auto; }
 
-::selection {
-  background: var(--color-gold-300);
-  color: var(--color-emerald-900);
-}
+/* ---------- misc ---------- */
+::selection { background: var(--color-gold); color: var(--color-brand-deep); }
 
 :focus-visible {
-  outline: 2px solid var(--color-gold-500);
-  outline-offset: 2px;
-  border-radius: 2px;
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+}
+
+/* details/summary accordion marker */
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+details[open] .plus { transform: rotate(45deg); }
+
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.07;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js [data-reveal], .js [data-reveal="clip"], .js .words .w > span {
+    opacity: 1 !important; transform: none !important; transition: none !important;
+  }
+  .js [data-reveal="clip"]::after { display: none; }
+  .js [data-reveal="clip"] img { transform: none !important; }
+  .hero-slide, .hero-slide > div, .marquee, .parallax, .parallax-exit, .scrub-words .sw { animation: none !important; }
+  .hero-slide:first-child { opacity: 1; }
+}
+
+/* mobile menu entrance */
+.menu-in { animation: menu-in 0.45s var(--ease-out) both; }
+.menu-link { opacity: 0; animation: menu-link 0.7s var(--ease-out) both; }
+@keyframes menu-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes menu-link { from { opacity: 0; transform: translate3d(0, 22px, 0); } to { opacity: 1; transform: none; } }
+
+/* items that appear when a list renders or grows (works for dynamic content) */
+.enter { opacity: 0; animation: menu-link 0.8s var(--ease-out) both; }
+@media (prefers-reduced-motion: reduce) { .enter { opacity: 1; animation: none; } }
+
+/* iOS zooms the page when a form field under 16px is focused — prevent that */
+@media (max-width: 767px) {
+  input, select, textarea { font-size: 16px !important; }
 }
