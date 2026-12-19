@@ -307,3 +307,53 @@ details[open] .plus { transform: rotate(45deg); }
 @media (max-width: 767px) {
   input, select, textarea { font-size: 16px !important; }
 }
+
+/* ---------- brand intro (home page, first visit of a session) ---------- */
+.intro { display: none; }
+.intro-on .intro {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6rem;
+  background: var(--color-brand-deep);
+  pointer-events: none;
+  /* the curtain lifts by itself — it can never get stuck, even without JS */
+  animation: intro-lift 0.85s var(--ease-out) 1.15s forwards;
+}
+.intro-word {
+  font-size: 0.72rem;
+  letter-spacing: 0.5em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  opacity: 0;
+  animation: intro-in 0.7s var(--ease-out) 0.7s forwards;
+}
+@keyframes intro-lift { to { transform: translate3d(0, -101%, 0); visibility: hidden; } }
+@keyframes intro-in { from { opacity: 0; transform: translate3d(0, 8px, 0); } to { opacity: 1; transform: none; } }
+
+.mk-d { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1s var(--ease-out) forwards; animation-delay: calc(var(--i) * 0.22s); }
+.mk-f { opacity: 0; animation: fade-in 0.5s ease 0.8s forwards; }
+
+/* ---------- line-drawn sofa ---------- */
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes fade-in { to { opacity: 1; } }
+.sofa { width: 100%; height: auto; overflow: visible; }
+.js .sofa .d { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.js .sofa .f { opacity: 0; }
+.js .sofa.in .d {
+  animation: draw 1.3s var(--ease-out) forwards;
+  animation-delay: calc(var(--i) * 0.17s);
+}
+.js .sofa.in .f {
+  animation: fade-in 0.9s ease forwards;
+  animation-delay: calc(0.5s + var(--i) * 0.17s);
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro { display: none !important; }
+  .js .sofa .d, .mk-d { stroke-dashoffset: 0; animation: none !important; }
+  .js .sofa .f, .mk-f { opacity: 1; animation: none !important; }
+}

@@ -8,6 +8,7 @@ import { useEffect } from "react";
  *  - [data-reveal]  fades / slides / unveils elements as they scroll into view
  *  - .words         headline words rise one after another
  *  - [data-count]   numbers count up once
+ *  - [data-draw]    line drawings draw themselves
  * Everything else (parallax, hero slideshow, marquee) is pure CSS.
  */
 export function Motion() {
@@ -16,7 +17,7 @@ export function Motion() {
   useEffect(() => {
     (window as unknown as { __m: boolean }).__m = true;
     const targets = Array.from(
-      document.querySelectorAll<HTMLElement>("[data-reveal], .words, [data-count]"),
+      document.querySelectorAll<HTMLElement>("[data-reveal], .words, [data-count], [data-draw]"),
     );
     if (!targets.length) return;
 
@@ -48,14 +49,19 @@ export function Motion() {
       return;
     }
 
+    const introOn = document.documentElement.classList.contains("intro-on");
     const io = new IntersectionObserver(
       (entries) => {
         for (const e of entries) {
           if (!e.isIntersecting) continue;
           const el = e.target as HTMLElement;
-          el.classList.add("in");
-          if (el.dataset.count) count(el);
           io.unobserve(el);
+          // on the very first paint, wait for the brand intro to lift
+          const hold = introOn ? Math.max(0, 1200 - performance.now()) : 0;
+          window.setTimeout(() => {
+            el.classList.add("in");
+            if (el.dataset.count) count(el);
+          }, hold);
         }
       },
       { rootMargin: "0px 0px -8% 0px", threshold: 0.06 },

@@ -5,6 +5,7 @@ import { Marquee } from "@/components/Marquee";
 import { Rail } from "@/components/Rail";
 import { ScrollStory } from "@/components/ScrollStory";
 import { MaterialsPicker } from "@/components/MaterialsPicker";
+import { SofaDraw } from "@/components/SofaDraw";
 import { Words } from "@/components/Words";
 import { PRODUCTS, CATEGORIES, COLLECTIONS, byCategory, byCode } from "@/lib/catalogue";
 import { MATERIALS } from "@/lib/options";
@@ -115,22 +116,25 @@ export default function Home() {
 
       {/* ───────── statement ───────── */}
       <section className="on-light bg-ivory">
-        <div className="mx-auto max-w-[1400px] px-5 py-20 sm:px-8 lg:py-36">
-          <p data-reveal="fade" className="eyebrow text-gold-ink">
-            Who we are
-          </p>
-          <p className="scrub-words font-display t-2 mt-7 max-w-5xl !leading-[1.15] text-ink">
-            {STATEMENT.split(" ").map((w, i) => (
-              <span key={i} className="sw">
-                {w}{" "}
-              </span>
-            ))}
-          </p>
-          <div data-reveal className="mt-10">
-            <Link href="/about" className="link-arrow text-brand">
-              Our story <span aria-hidden="true">→</span>
-            </Link>
+        <div className="mx-auto grid max-w-[1400px] items-center gap-14 px-5 py-20 sm:px-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20 lg:py-36">
+          <div>
+            <p data-reveal="fade" className="eyebrow text-gold-ink">
+              Who we are
+            </p>
+            <p className="scrub-words font-display t-2 mt-7 !leading-[1.15] text-ink">
+              {STATEMENT.split(" ").map((w, i) => (
+                <span key={i} className="sw">
+                  {w}{" "}
+                </span>
+              ))}
+            </p>
+            <div data-reveal className="mt-10">
+              <Link href="/about" className="link-arrow text-brand">
+                Our story <span aria-hidden="true">→</span>
+              </Link>
+            </div>
           </div>
+          <SofaDraw />
         </div>
       </section>
 

@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Manrope } from "next/font/google";
 import "./globals.css";
+import { Mark } from "@/components/Logo";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { WhatsAppFab } from "@/components/WhatsAppFab";
@@ -84,7 +85,7 @@ export default function RootLayout({
         {/* Marks the page as JS-capable before first paint, so scroll
             animations never flash and nothing is hidden if JS fails. */}
         <script dangerouslySetInnerHTML={{ __html:
-              "document.documentElement.classList.add('js');setTimeout(function(){if(!window.__m)document.documentElement.classList.remove('js')},4000)" }} />
+              "var h=document.documentElement;h.classList.add('js');setTimeout(function(){if(!window.__m)h.classList.remove('js')},4000);try{if(location.pathname==='/'&&!sessionStorage.getItem('ci')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){h.classList.add('intro-on');sessionStorage.setItem('ci','1')}}catch(e){}" }} />
       </head>
       <body className="min-h-screen antialiased">
         <script
@@ -98,6 +99,10 @@ export default function RootLayout({
           Skip to content
         </a>
         <div className="progress-bar" aria-hidden="true" />
+        <div className="intro" aria-hidden="true">
+          <Mark draw className="h-24 w-auto text-gold" />
+          <p className="intro-word">The Craftique House</p>
+        </div>
         <Header />
         <main id="main">{children}</main>
         <Footer />
