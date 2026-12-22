@@ -5,7 +5,7 @@
 export const SITE = {
   name: "The Craftique House",
   shortName: "Craftique",
-  tagline: "Built in our own factories, from your drawing",
+  tagline: "Furniture and fixtures built for the spaces people remember",
   description:
     "Furniture and fixture manufacturers: store fixtures, sofas and beds, office and school furniture and custom metalwork — designed and built in our own 75,000 sq ft factories.",
   url: "https://craftiquehouse.com",
@@ -14,13 +14,7 @@ export const SITE = {
   whatsappDisplay: "+91 98765 43210",
   phone: "+91 98765 43210",
   email: "hello@craftiquehouse.com",
-  address: {
-    street: "Sector 13, GIDA",
-    city: "Gorakhpur",
-    region: "Uttar Pradesh",
-    postal: "273209",
-    country: "IN",
-  },
+  country: "IN",
   hours: "Mon–Sat, 10am–7pm IST",
   social: {
     instagram: "https://instagram.com/thecraftiquehouse",

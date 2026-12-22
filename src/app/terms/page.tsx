@@ -57,14 +57,13 @@ export default function TermsPage() {
 
         <h2>6. Governing law</h2>
         <p>
-          These terms are governed by the laws of India, and the courts of{" "}
-          {SITE.address.city}, {SITE.address.region} have exclusive jurisdiction.
+          These terms are governed by the laws of India, and the courts of India
+          have exclusive jurisdiction.
         </p>
 
         <h2>7. Contact</h2>
         <p>
-          {SITE.name}, {SITE.address.street}, {SITE.address.city},{" "}
-          {SITE.address.region} {SITE.address.postal}.{" "}
+          {SITE.name}.{" "}
           <a href={`mailto:${SITE.email}`}>{SITE.email}</a> · {SITE.phone}
         </p>
       </LegalBody>

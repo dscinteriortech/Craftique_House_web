@@ -44,9 +44,9 @@ export function Footer() {
 
           <FooterCol title="Visit & contact">
             <li className="text-sm leading-relaxed text-ivory/60">
-              Factories in {SITE.address.city}, {SITE.address.region}
+              Two factories, one wood line
               <br />
-              and Virar, Maharashtra
+              and one metal line
             </li>
             <li>
               <a href={`tel:${SITE.phone.replace(/\s/g, "")}`} className="text-sm text-ivory/60 transition-colors hover:text-gold">

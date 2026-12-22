@@ -67,11 +67,7 @@ const orgSchema = {
   email: SITE.email,
   address: {
     "@type": "PostalAddress",
-    streetAddress: SITE.address.street,
-    addressLocality: SITE.address.city,
-    addressRegion: SITE.address.region,
-    postalCode: SITE.address.postal,
-    addressCountry: SITE.address.country,
+    addressCountry: SITE.country,
   },
   sameAs: Object.values(SITE.social),
 };

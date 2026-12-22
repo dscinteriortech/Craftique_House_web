@@ -32,7 +32,7 @@ export default function AboutPage() {
           <Words text="We are the *factory*" className="t-2 text-ink" />
           <div className="space-y-6 text-base leading-relaxed text-ink-soft">
             <p data-reveal>
-              We run two factories — 50,000 sq ft in Gorakhpur and 25,000 sq ft in Virar — with a full wood line and a full metal line. Panels, frames, upholstery and finishing all happen in our own buildings, on our own machines.
+              We run two factories — 75,000 sq ft in all — with a full wood line and a full metal line. Panels, frames, upholstery and finishing all happen in our own buildings, on our own machines.
             </p>
             <p data-reveal>
               Being the manufacturer changes what is possible. The person taking your brief works in the same building as the person cutting the frame, so &ldquo;can you make it 18 centimetres narrower?&rdquo; is a production note, not a reason to say no. That is true for one sofa and for a roll-out across many stores.
@@ -67,7 +67,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-[1400px] px-5 py-20 text-center sm:px-8 lg:py-32">
           <Words text="Come and *see it*" className="t-1 mx-auto text-ink" />
           <p data-reveal className="mx-auto mt-5 max-w-md text-base text-ink-soft">
-            {SITE.address.street}, {SITE.address.city}, {SITE.address.region}
+            Visits are by appointment. Tell us when you would like to come.
             <br />
             {SITE.hours}
           </p>

@@ -9,7 +9,7 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Factory",
-  description: `Inside the ${SITE.name} factories: ${FACTORY.totalSqFt.toLocaleString("en-IN")} sq ft across two sites, with a full wood line and metal line under one roof.`,
+  description: `Inside the ${SITE.name} factories: ${FACTORY.totalSqFt.toLocaleString("en-IN")} sq ft across two factories, with a full wood line and metal line under one roof.`,
   alternates: { canonical: "/factory" },
 };
 
@@ -59,7 +59,7 @@ export default function FactoryPage() {
             {[
               [FACTORY.totalSqFt, " sq ft", "of manufacturing space"],
               [18, "", "machines — 10 wood, 8 metal"],
-              [2, "", "factories, north and west India"],
+              [2, "", "factories, wood and metal under our control"],
             ].map(([n, suffix, label], i) => (
               <div key={String(label)} data-reveal style={{ "--d": i } as React.CSSProperties}>
                 <p className="font-display text-6xl text-gold lg:text-7xl">

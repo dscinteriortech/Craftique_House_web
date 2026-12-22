@@ -221,8 +221,8 @@ export const RANGE: RangeItem[] = [
 export const FACTORY = {
   totalSqFt: 75000,
   sites: [
-    { place: "Gorakhpur, Uttar Pradesh", sqft: "50,000 sq ft", role: "North India unit" },
-    { place: "Virar, Maharashtra", sqft: "25,000 sq ft", role: "West India unit" },
+    { place: "Wood line", sqft: "CNC routing · edge banding · panel sawing · pressing", role: "10 machines" },
+    { place: "Metal line", sqft: "Laser cutting · press braking · tube bending · finishing", role: "8 machines" },
   ],
   photos: ["fac-1", "fac-4", "fac-5", "fac-3", "fac-6"].map(photo),
 };

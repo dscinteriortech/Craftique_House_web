@@ -77,9 +77,9 @@ export default function Home() {
 
         <div className="mx-auto w-full max-w-[1400px] px-5 pb-14 pt-40 sm:px-8 lg:pb-20">
           <p data-reveal="fade" className="eyebrow text-gold">
-            Gorakhpur · Virar · Made in India
+            Furniture &amp; fixture manufacturers
           </p>
-          <Words as="h1" text="Your drawing. *Our factory.*" className="h-hero mt-5 max-w-5xl" delay={150} />
+          <Words as="h1" text="Built for the spaces *people remember.*" className="h-hero mt-5 max-w-5xl" delay={150} />
           <p
             data-reveal
             style={{ "--d": 5 } as React.CSSProperties}

@@ -61,8 +61,7 @@ export default function PrivacyPage() {
 
         <h2>Contact</h2>
         <p>
-          {SITE.name}, {SITE.address.street}, {SITE.address.city},{" "}
-          {SITE.address.region} {SITE.address.postal}.{" "}
+          {SITE.name}.{" "}
           <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
         </p>
       </LegalBody>

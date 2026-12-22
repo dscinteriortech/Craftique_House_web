@@ -74,11 +74,7 @@ export default function ContactPage() {
               <p data-reveal="fade" className="eyebrow text-gold-ink">Visit</p>
               <h2 data-reveal className="font-display t-2 mt-4 text-ink">The factory</h2>
               <address data-reveal className="mt-5 text-base not-italic leading-relaxed text-ink-soft">
-                {SITE.address.street}, {SITE.address.city}
-                <br />
-                {SITE.address.region} {SITE.address.postal}
-                <br />
-                Second factory: Virar, Maharashtra
+                Visits are by appointment. Write to us and we will send the address.
                 <br />
                 <span className="text-ink-muted">{SITE.hours}</span>
               </address>
