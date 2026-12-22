@@ -5,7 +5,7 @@
 export const SITE = {
   name: "The Craftique House",
   shortName: "Craftique",
-  tagline: "Furniture and fixtures made in our own factories",
+  tagline: "Built in our own factories, from your drawing",
   description:
     "Furniture and fixture manufacturers: store fixtures, sofas and beds, office and school furniture and custom metalwork — designed and built in our own 75,000 sq ft factories.",
   url: "https://craftiquehouse.com",

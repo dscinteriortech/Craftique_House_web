@@ -77,15 +77,15 @@ export default function Home() {
 
         <div className="mx-auto w-full max-w-[1400px] px-5 pb-14 pt-40 sm:px-8 lg:pb-20">
           <p data-reveal="fade" className="eyebrow text-gold">
-            Furniture &amp; fixture manufacturers
+            Gorakhpur · Virar · Made in India
           </p>
-          <Words as="h1" text="Furniture and fixtures, *made properly.*" className="h-hero mt-5 max-w-5xl" delay={150} />
+          <Words as="h1" text="Your drawing. *Our factory.*" className="h-hero mt-5 max-w-5xl" delay={150} />
           <p
             data-reveal
             style={{ "--d": 5 } as React.CSSProperties}
             className="mt-7 max-w-lg text-base leading-relaxed text-ivory/75 sm:text-lg"
           >
-            Sofas and beds, store fixtures, office and school furniture — designed, built and finished in our own factories.
+            Sofas and beds, store fixtures, office and school furniture, metalwork. Built in wood, metal and fabric, from a single piece to a full store rollout.
           </p>
           <div data-reveal style={{ "--d": 7 } as React.CSSProperties} className="mt-9 flex flex-wrap gap-3">
             <Link href="/projects" className="btn btn-gold">
@@ -325,7 +325,7 @@ export default function Home() {
           <p data-reveal="fade" className="eyebrow text-gold">
             Start a project
           </p>
-          <Words text="Have something to build? *Let's make it.*" className="t-1 mx-auto mt-6 max-w-4xl" />
+          <Words text="Bring us the drawing. *We'll build it.*" className="t-1 mx-auto mt-6 max-w-4xl" />
           <div data-reveal style={{ "--d": 5 } as React.CSSProperties} className="mt-10 flex flex-wrap justify-center gap-3">
             <Link href="/enquire" className="btn btn-gold">
               Tell us about it
