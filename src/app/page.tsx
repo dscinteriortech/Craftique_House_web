@@ -278,7 +278,7 @@ export default function Home() {
               <p data-reveal="fade" className="eyebrow text-gold-ink">
                 Home furniture
               </p>
-              <Words text="Sofas, beds & *chairs*" className="t-1 mt-5 text-ink" />
+              <Words text="Furniture for *the home*" className="t-1 mt-5 text-ink" />
             </div>
             <Link data-reveal href="/portfolio" className="link-arrow text-brand">
               Browse all {PRODUCTS.length} pieces <span aria-hidden="true">→</span>

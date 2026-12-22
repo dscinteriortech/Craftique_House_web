@@ -216,6 +216,20 @@ export const RANGE: RangeItem[] = [
   },
 ];
 
+/* ───────────────────── more home furniture (example photos) ───────────────────── */
+
+/** Home furniture we build beyond the catalogue. Photos are illustrative stock images. */
+export const MORE_FURNITURE = [
+  { title: "Dining tables & chairs", note: "Solid wood, veneer or metal frames", image: "stock-dining" },
+  { title: "Wardrobes & walk-ins", note: "Built to the wall, with fitted interiors", image: "stock-wardrobe" },
+  { title: "Solid-wood beds", note: "Timber frames, headboards, storage", image: "stock-bed" },
+  { title: "Bedroom sets", note: "Bed, dresser and side tables to match", image: "stock-bedroom" },
+  { title: "TV units & wall panels", note: "Shelving, lighting and cable-ready", image: "stock-tv" },
+  { title: "Coffee & side tables", note: "Wood, metal and mixed-material tops", image: "stock-coffee" },
+  { title: "Study desks", note: "Compact, shelved or wall-fitted", image: "stock-desk" },
+  { title: "Armchairs & lounge chairs", note: "Any fabric, leather or boucle", image: "stock-armchair" },
+].map((m) => ({ ...m, photo: photo(m.image) }));
+
 /* ───────────────────────── factory ───────────────────────── */
 
 export const FACTORY = {
