@@ -2,17 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { Words } from "@/components/Words";
-import { byCode } from "@/lib/catalogue";
 import { SITE, waLink } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: `Talk to ${SITE.name} — WhatsApp, phone or email. Ask a question, request fabric swatches, arrange a workshop visit or start a project.`,
+  description: `Talk to ${SITE.name} — WhatsApp, phone or email. Ask a question, request samples, arrange a factory visit or start a project.`,
   alternates: { canonical: "/contact" },
 };
 
 const FAQ: [string, string][] = [
-  ["Can you build to an exact size?", "Yes. Give us the width in centimetres and we build to it. It is the main advantage of working with a manufacturer."],
+  ["What do you make?", "Store fixtures, home furniture (sofas, beds, chairs), office furniture, school and institutional furniture, and custom metalwork. If it can be drawn, we can build it."],
+  ["Can you handle many stores or sites?", "Yes. We make repeat fixtures to one standard and send them to each site, with fitting support where needed."],
+  ["Can you build to an exact size?", "Yes. Give us the dimensions or a drawing and we build to it. It is the main advantage of working with a manufacturer."],
   ["Can a layout be changed?", "Yes. Mirror the chaise, add a seat or an ottoman, or split a long run into modules that fit through your stairwell."],
   ["What if I want something that isn't in the portfolio?", "We build bespoke from a sketch, a photograph, or just dimensions and a description. Our team draws it, and nothing is built until you approve."],
   ["Can I see the fabric first?", "Yes. We can post physical swatches anywhere in India. No screen shows fabric accurately, so we'd rather you saw the real cloth in your own light."],
@@ -30,7 +31,7 @@ const faqSchema = {
 
 export default function ContactPage() {
   const ways = [
-    { t: "WhatsApp", d: "The fastest way. Send a photo of the room and we'll reply with ideas.", a: "Open WhatsApp", h: waLink(`Hi ${SITE.name}, I have a question.`), ext: true },
+    { t: "WhatsApp", d: "The fastest way. Send a drawing or a photo and we'll reply with ideas.", a: "Open WhatsApp", h: waLink(`Hi ${SITE.name}, I have a question.`), ext: true },
     { t: "Phone", d: SITE.hours, a: SITE.phone, h: `tel:${SITE.phone.replace(/\s/g, "")}` },
     { t: "Email", d: "For drawings, details and contract work.", a: SITE.email, h: `mailto:${SITE.email}` },
   ];
@@ -40,8 +41,8 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Contact"
         title="Let's *talk*"
-        intro="Messages reach the team in the workshop, so we can usually answer a question about construction on the spot."
-        image={byCode("S106")?.images[0]}
+        intro="Messages reach the team in the factory, so we can usually answer a question about construction on the spot."
+        image="/work/fac-5.jpg"
       />
 
       <section className="on-light bg-ivory">
@@ -71,11 +72,13 @@ export default function ContactPage() {
           <div className="mt-16 grid gap-10 border-t border-line pt-14 lg:grid-cols-[1fr_1.6fr] lg:gap-24">
             <div>
               <p data-reveal="fade" className="eyebrow text-gold-ink">Visit</p>
-              <h2 data-reveal className="font-display t-2 mt-4 text-ink">The workshop</h2>
+              <h2 data-reveal className="font-display t-2 mt-4 text-ink">The factory</h2>
               <address data-reveal className="mt-5 text-base not-italic leading-relaxed text-ink-soft">
-                {SITE.address.street}
+                {SITE.address.street}, {SITE.address.city}
                 <br />
-                {SITE.address.city}, {SITE.address.region} {SITE.address.postal}
+                {SITE.address.region} {SITE.address.postal}
+                <br />
+                Second factory: Virar, Maharashtra
                 <br />
                 <span className="text-ink-muted">{SITE.hours}</span>
               </address>

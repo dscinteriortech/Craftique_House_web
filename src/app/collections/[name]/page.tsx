@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ name: str
   const title = items[0].collection;
   return {
     title: `${title} collection`,
-    description: `The ${title} collection — ${items.length} pieces sharing the same proportions and detailing, made in our own workshop.`,
+    description: `The ${title} collection — ${items.length} pieces sharing the same proportions and detailing, made in our own factory.`,
     alternates: { canonical: `/collections/${name.toLowerCase()}` },
   };
 }

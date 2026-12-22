@@ -15,7 +15,7 @@ checkout.
 ```bash
 npm install
 npm run dev        # http://localhost:3000
-npm run build      # static export to ./out (128 pages) + prefetch-file fix
+npm run build      # static export to ./out (137 pages) + prefetch-file fix
 npm run lint
 npm run deploy     # build + wrangler deploy (normally Cloudflare does this on git push)
 ```
@@ -32,17 +32,30 @@ Config: `wrangler.jsonc`, `public/_redirects`.
 
 | Route | What it is |
 |---|---|
-| `/` | Home: hero slideshow, categories, featured rail, "how a piece is made" scroll story, fabric picker, counters, collections, CTA |
-| `/portfolio`, `/portfolio/[category]` | The full portfolio, filterable (by type, wall width, collection) |
-| `/piece/[slug]` | A piece, with swipe gallery, lightbox and the options explorer |
-| `/collections`, `/collections/[name]` | The curated collections |
-| `/workshop` | How we make things (frame, foam, upholstery, finish) and what can be customised |
+| `/` | Home: hero slideshow, what we make, selected projects, factory, how we work, client brands, home furniture, fabrics |
+| `/range` | Everything we make: store fixtures, home furniture, office, school and institutional, metalwork, custom |
+| `/projects`, `/projects/[slug]` | Seven fixture projects with photo galleries, plus the client-brand wall |
+| `/portfolio`, `/portfolio/[category]`, `/piece/[slug]` | The 100-piece home-furniture catalogue (sofas, beds, chairs) with the options explorer |
+| `/collections`, `/collections/[name]` | The catalogue's collections |
+| `/factory` | Two factories, wood line (10 machines), metal line (8 machines), the six-step process |
 | `/about`, `/contact` | Contact page includes the FAQ |
-| `/enquire` | 4-step project enquiry, sent by WhatsApp or email |
+| `/enquire` | 3-step project enquiry, sent by WhatsApp or email |
 | `/privacy`, `/terms` | Drafts. **Need legal review before launch** |
 
-Old URLs (`/shop`, `/product/...`, `/faq`, `/manufacturing`, ...) 301-redirect
-via `public/_redirects`.
+Old URLs (`/shop`, `/product/...`, `/workshop`, `/faq`, ...) 301-redirect via `public/_redirects`.
+
+### Where the content lives
+
+| To change | Edit |
+|---|---|
+| Projects, range categories, machines, process steps, client logos | `src/data/work.ts` |
+| Project / factory / stock photos | `assets/work-src/` then `node scripts/optimize-images.mjs` |
+| Catalogue pieces (sofas, beds, chairs) | `src/data/products.json` |
+| Phone, WhatsApp, email, address | `src/lib/site.ts` |
+
+Stock photos (school and office categories on `/range`, files `stock-*.jpg`, from
+Pexels, free licence) are shown with an "Example photo" tag. Replace them with your own
+by dropping a photo into `assets/work-src/` under the same name.
 
 ### Design
 
@@ -54,10 +67,10 @@ respected.
 
 ### Images
 
-Originals are in `assets/products-src/` (not deployed). Run
+Originals are in `assets/products-src/` and `assets/work-src/` (not deployed). Run
 `node scripts/optimize-images.mjs` to regenerate the WebP files in
-`public/img/p/` (a full-size and a 480px version of each). `src/lib/image-loader.ts`
-maps the `/products/X.jpg` paths in `products.json` onto them. After adding a
+`public/img/p/` and `public/img/w/` (a full-size and a 480px version of each). `src/lib/image-loader.ts`
+maps the `/products/X.jpg` and `/work/X.jpg` paths onto them. After adding a
 photo, put the original in `assets/products-src/` and re-run the script.
 
 ### The options explorer
@@ -140,7 +153,7 @@ any headless CMS) and every page keeps working — the `Product` type in
 
 ## SEO
 
-- Static generation for all 128 pages
+- Static generation for all 137 pages
 - Per-product `<title>`, description and Open Graph image
 - `schema.org` markup: `Organization` + `LocalBusiness`, `Product` (no
   offers), `BreadcrumbList`, `FAQPage`

@@ -11,7 +11,7 @@ export function Footer() {
           <div>
             <Logo />
             <p className="mt-6 max-w-xs text-sm leading-relaxed text-ivory/60">
-              Sofas, beds, chairs and tables — designed, built and finished in our own workshop.
+              Store fixtures, sofas and beds, office and school furniture — designed, built and finished in our own factories.
             </p>
             <a
               href={waLink(`Hi ${SITE.name}, I'd like to talk about a project.`)}
@@ -23,8 +23,10 @@ export function Footer() {
             </a>
           </div>
 
-          <FooterCol title="Portfolio">
-            <FooterLink href="/portfolio">All work</FooterLink>
+          <FooterCol title="Our work">
+            <FooterLink href="/projects">Projects</FooterLink>
+            <FooterLink href="/range">What we make</FooterLink>
+            <FooterLink href="/portfolio">Home furniture</FooterLink>
             {CATEGORIES.map((c) => (
               <FooterLink key={c.slug} href={`/portfolio/${c.slug}`}>
                 {c.plural}
@@ -34,7 +36,7 @@ export function Footer() {
           </FooterCol>
 
           <FooterCol title="Company">
-            <FooterLink href="/workshop">Workshop</FooterLink>
+            <FooterLink href="/factory">Factory</FooterLink>
             <FooterLink href="/about">About</FooterLink>
             <FooterLink href="/contact">Contact &amp; FAQ</FooterLink>
             <FooterLink href="/enquire">Start a project</FooterLink>
@@ -42,9 +44,9 @@ export function Footer() {
 
           <FooterCol title="Visit & contact">
             <li className="text-sm leading-relaxed text-ivory/60">
-              {SITE.address.street}
+              Factories in {SITE.address.city}, {SITE.address.region}
               <br />
-              {SITE.address.city}, {SITE.address.region} {SITE.address.postal}
+              and Virar, Maharashtra
             </li>
             <li>
               <a href={`tel:${SITE.phone.replace(/\s/g, "")}`} className="text-sm text-ivory/60 transition-colors hover:text-gold">

@@ -7,9 +7,10 @@ import { Logo } from "./Logo";
 import { SITE, waLink } from "@/lib/site";
 
 const NAV = [
-  { href: "/portfolio", label: "Portfolio" },
-  { href: "/collections", label: "Collections" },
-  { href: "/workshop", label: "Workshop" },
+  { href: "/range", label: "What we make" },
+  { href: "/projects", label: "Projects" },
+  { href: "/portfolio", label: "Furniture" },
+  { href: "/factory", label: "Factory" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];

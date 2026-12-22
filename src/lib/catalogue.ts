@@ -33,7 +33,7 @@ const ALL_CATEGORIES: {
     slug: "tables",
     label: "Coffee Table",
     plural: "Tables",
-    blurb: "Cut and finished in our workshop.",
+    blurb: "Cut and finished in our factory.",
   },
 ];
 

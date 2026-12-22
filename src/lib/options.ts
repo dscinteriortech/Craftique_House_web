@@ -156,7 +156,7 @@ export const OPTION_GROUPS: OptionGroup[] = [
 
 export const FEATURE_BADGES = [
   { title: "Modular Configuration", body: "Seats, chaises and ottomans that rearrange as your room changes." },
-  { title: "Premium Upholstery", body: "Weaves, linens, bouclé and full-grain Italian hide, cut in our own workshop." },
+  { title: "Premium Upholstery", body: "Weaves, linens, bouclé and full-grain Italian hide, cut in our own factory." },
   { title: "High-Density Comfort Foam", body: "Moulded high-resilience cores that hold their shape for years, not months." },
   { title: "Solid Hardwood Frame", body: "Kiln-dried hardwood, corner-blocked, glued and screwed. Never particle board." },
   { title: "Custom Sizes Available", body: "Any width, any depth. Give us the wall and we build to it." },

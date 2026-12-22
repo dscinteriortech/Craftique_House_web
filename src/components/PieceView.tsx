@@ -112,7 +112,7 @@ export function PieceView({ product }: { product: Product }) {
     ...(product.height ? ([["Height", `${product.height} cm`]] as [string, string][]) : []),
     ["Frame", "Kiln-dried solid hardwood"],
     ["Seat core", "High-resilience foam"],
-    ["Made", "In our own workshop, to order"],
+    ["Made", "In our own factory, to order"],
   ];
 
   return (

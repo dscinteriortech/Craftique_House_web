@@ -21,7 +21,7 @@ const COPY: Record<CategorySlug, { title: string; intro: string }> = {
   },
   tables: {
     title: "Coffee *tables*",
-    intro: "Cut and finished in our workshop to suit the seating heights across the range.",
+    intro: "Cut and finished in our factory to suit the seating heights across the range.",
   },
 };
 

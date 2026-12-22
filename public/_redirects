@@ -1,8 +1,9 @@
 # Old addresses from the first version of the site → their new homes
 /shop /portfolio 301
-/manufacturing /workshop 301
-/craftsmanship /workshop 301
-/customisation /workshop 301
+/manufacturing /factory 301
+/craftsmanship /factory 301
+/customisation /factory 301
+/workshop /factory 301
 /faq /contact 301
 /tell-us-about-your-room /enquire 301
 /cart /portfolio 301

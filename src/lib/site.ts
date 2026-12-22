@@ -5,9 +5,9 @@
 export const SITE = {
   name: "The Craftique House",
   shortName: "Craftique",
-  tagline: "Furniture made in our own workshop",
+  tagline: "Furniture and fixtures made in our own factories",
   description:
-    "A portfolio of modular sofas, upholstered beds, accent chairs and tables — designed and manufactured in our own workshop. Custom sizes and 40+ upholstery options.",
+    "Furniture and fixture manufacturers: store fixtures, sofas and beds, office and school furniture and custom metalwork — designed and built in our own 75,000 sq ft factories.",
   url: "https://craftiquehouse.com",
   /** Digits only, with country code. Used to build wa.me links. */
   whatsapp: "919876543210",
@@ -15,10 +15,10 @@ export const SITE = {
   phone: "+91 98765 43210",
   email: "hello@craftiquehouse.com",
   address: {
-    street: "Craftique Works, Plot 14, Industrial Estate",
-    city: "Jaipur",
-    region: "Rajasthan",
-    postal: "302013",
+    street: "Sector 13, GIDA",
+    city: "Gorakhpur",
+    region: "Uttar Pradesh",
+    postal: "273209",
     country: "IN",
   },
   hours: "Mon–Sat, 10am–7pm IST",

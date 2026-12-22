@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const p = getProduct(slug);
   if (!p) return { title: "Piece not found" };
   const title = `${p.name} — ${p.config}`;
-  const description = `${p.blurb} Made in our own workshop, in many fabrics and custom sizes.`;
+  const description = `${p.blurb} Made in our own factory, in many fabrics and custom sizes.`;
   return {
     title,
     description,
